@@ -16949,3 +16949,564 @@ dialog.nlh-lightbox-dialog::backdrop {
     flex-direction: column;
   }
 }
+
+
+/* ==========================================================================
+   GLOBAL RESPONSIVE PERFECTION LAYER (TABLET <= 1024px & MOBILE <= 767px / <= 480px)
+   Desktop (>= 1025px) stays completely untouched; zero overrides, zero overflow
+   ========================================================================== */
+
+/* Safe horizontal overflow protection on primary layout shells */
+html,
+body,
+.site-main,
+.nlh-elec-page,
+.nlh-efoot {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+/* ── Tablet & Compact Laptop (<= 1024px) ───────────────────────────────── */
+@media (max-width: 1024px) {
+  /* Header: keep right cluster balanced on tablet */
+  .nlh-header-wrapper .nlh-main-nav-inner {
+    min-height: 78px;
+    gap: 12px;
+  }
+
+  .nlh-header-wrapper .nlh-right-cluster {
+    gap: 12px;
+  }
+
+  .nlh-header-wrapper .nlh-call-button {
+    padding: 9px 16px;
+    font-size: 13px;
+  }
+
+  /* Project Tabs: switch to clean 2x2 grid below 960px so 4 pills never clip on tablet */
+  .nlh-projects-section .e-n-tabs-heading {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    max-width: 680px;
+    border-radius: 22px;
+    padding: 8px;
+    gap: 8px;
+  }
+
+  .nlh-projects-section .e-n-tab-title {
+    justify-content: flex-start;
+    width: 100%;
+    padding: 9px 14px;
+    border-radius: 15px;
+  }
+
+  .nlh-projects-section .nlh-tab-count {
+    margin-left: auto;
+  }
+
+  /* PageHeader: refined tablet spacing */
+  .nlh-elec-page-header {
+    padding: 72px 0 60px;
+  }
+
+  .nlh-elec-page-title {
+    font-size: clamp(30px, 4.2vw, 42px);
+  }
+
+  /* Process connector hidden when cards stack or wrap */
+  .nlh-process-cards-grid::before {
+    display: none;
+  }
+}
+
+/* ── Mobile & Large Phone (<= 767px) ───────────────────────────────────── */
+@media (max-width: 767px) {
+  /* Header Mobile Polish */
+  .nlh-header-wrapper .nlh-topbar-inner {
+    min-height: 36px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    gap: 8px;
+  }
+
+  .nlh-topbar-cred-pill {
+    font-size: 9.5px;
+    padding: 3px 8px;
+  }
+
+  .nlh-topbar-emergency {
+    font-size: 11px;
+    gap: 6px;
+  }
+
+  .nlh-header-wrapper .nlh-main-nav-inner {
+    min-height: 68px;
+    gap: 8px;
+  }
+
+  .nlh-header-wrapper .nlh-right-cluster {
+    gap: 8px;
+  }
+
+  .nlh-header-wrapper .nlh-call-button {
+    padding: 8px 13px;
+    font-size: 12.5px;
+    min-height: 40px;
+  }
+
+  .nlh-header-wrapper .nlh-hamburger-btn {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+  }
+
+  /* Mobile Drawer: full safe scrolling & comfortable tap targets */
+  .nlh-mobile-drawer {
+    width: min(88vw, 340px);
+    max-width: 100vw;
+  }
+
+  .nlh-drawer-link {
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+  }
+
+  .nlh-drawer-accordion-btn {
+    width: 44px;
+    height: 44px;
+  }
+
+  /* Hero: compact 2x2 stats strip instead of tall 4x1 stack */
+  .nlh-hero-badge {
+    font-size: 11px;
+    padding: 5px 12px;
+  }
+
+  .nlh-hero-brand-line {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+
+  .nlh-hero-stats-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 12px;
+    padding: 18px 16px;
+  }
+
+  .nlh-hero-stat-item {
+    gap: 10px;
+    padding: 4px 2px;
+  }
+
+  .nlh-hero-stat-num {
+    font-size: 24px;
+  }
+
+  .nlh-hero-stat-title {
+    font-size: 12.5px;
+  }
+
+  .nlh-hero-stat-sub {
+    font-size: 11px;
+  }
+
+  /* PageHeader Mobile Polish */
+  .nlh-elec-page-header {
+    padding: 56px 0 46px;
+  }
+
+  .nlh-elec-page-header-inner {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .nlh-elec-eyebrow-dark {
+    font-size: 10px;
+    padding: 5px 12px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+
+  .nlh-elec-page-title {
+    font-size: clamp(26px, 6.8vw, 34px);
+    line-height: 1.18;
+  }
+
+  .nlh-elec-page-subtitle {
+    font-size: 14.5px;
+    line-height: 1.6;
+  }
+
+  /* Prevent iOS Safari auto-zoom on form inputs (16px minimum) */
+  .nlh-con2-form-wrap .elementor-form .elementor-field-textual,
+  .nlh-con2-form-wrap .elementor-form .elementor-select-wrapper select,
+  .elementor-form .elementor-field-textual {
+    font-size: 16px;
+  }
+
+  /* Dedicated Pages: stack notice bar cleanly with zero min-width overflow */
+  .nlh-dp-notice-bar {
+    padding: 18px;
+    gap: 14px;
+  }
+
+  .nlh-dp-notice-left {
+    min-width: 0;
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .nlh-dp-notice-bar .nlh-dp-btn-primary {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Reviews page header stacking */
+  .nlh-dp-review-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .nlh-dp-review-head-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  /* Lightbox modal mobile ergonomics */
+  .nlh-lightbox-dialog {
+    width: 96vw;
+    max-width: 96vw;
+    max-height: 92dvh;
+    padding: 12px;
+  }
+
+  .nlh-lightbox-nav {
+    width: 40px;
+    height: 40px;
+    font-size: 24px;
+  }
+
+  .nlh-lightbox-prev {
+    left: 6px;
+  }
+
+  .nlh-lightbox-next {
+    right: 6px;
+  }
+
+  /* Service detail gallery 2-col on mobile */
+  .nlh-dp-gallery-wrap .nlh-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+
+/* ── Compact Mobile (<= 640px) ─────────────────────────────────────────── */
+@media (max-width: 640px) {
+  /* Reset desktop-only negative margins & fixed heading sizes on small phones */
+  .nlh-welcome-title {
+    font-size: 26px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    line-height: 1.24;
+  }
+
+  .nlh-services-title {
+    font-size: 23px;
+    margin-top: 0;
+    margin-bottom: 6px;
+    line-height: 1.25;
+  }
+
+  .nlh-process-title,
+  .elementor-15 .elementor-element.elementor-element-7bd2f04 .elementor-heading-title {
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 8px;
+    line-height: 1.25;
+  }
+
+  .nlh-process-desc p {
+    margin-top: 8px;
+    margin-bottom: 0;
+  }
+
+  .nlh-why2-title {
+    font-size: 24px;
+    line-height: 1.24;
+  }
+
+  .nlh-faq2-title {
+    font-size: 26px;
+    line-height: 1.22;
+  }
+
+  /* Why Choose Us mini metrics compact fit */
+  .nlh-why2-metrics {
+    gap: 8px;
+  }
+
+  .nlh-why2-metric-card {
+    padding: 12px 6px;
+    border-radius: 14px;
+  }
+
+  .nlh-why2-metric-val {
+    font-size: 20px;
+  }
+
+  .nlh-why2-metric-label {
+    font-size: 9.5px;
+    letter-spacing: 0.04em;
+  }
+
+  /* CTA Section compact phone polish */
+  .nlh-cta2-title {
+    font-size: 25px;
+  }
+
+  .nlh-cta2-phone-num {
+    font-size: 17px;
+  }
+
+  /* Reviews section & credibility ribbon wrapping */
+  .nlh-rev2-ribbon-inner {
+    padding: 14px 16px;
+    gap: 10px 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .nlh-rev2-ribbon-word {
+    font-size: 11px;
+    letter-spacing: 0.1em;
+  }
+
+  /* FAQ Help Strip stacking */
+  .nlh-faq2-help-strip {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px 18px;
+  }
+
+  .nlh-faq2-help-btn {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  /* Contact section dark card footer stacking */
+  .nlh-con2-info-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .nlh-con2-estimate-link {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  /* Footer single-column clean stack on small phones */
+  .nlh-efoot-main-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .nlh-efoot-brand-col,
+  .nlh-efoot-links-col,
+  .nlh-efoot-contact-hours-col {
+    grid-column: span 1 / span 1;
+  }
+
+  .nlh-efoot-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+  }
+
+  /* Dedicated About Us portrait & buttons */
+  .nlh-abt2-media {
+    padding: 6px;
+  }
+
+  .nlh-abt2-photo-frame {
+    aspect-ratio: 4 / 4.8;
+  }
+
+  .nlh-abt2-top-chip {
+    top: 12px;
+    left: 12px;
+    font-size: 10px;
+    padding: 5px 11px;
+  }
+
+  .nlh-abt2-glass-card {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    padding: 13px 15px;
+  }
+
+  .nlh-abt2-glass-title {
+    font-size: 16.5px;
+  }
+
+  .nlh-abt2-btn-row,
+  .nlh-dp-btn-row,
+  .nlh-dp-closing-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nlh-abt2-btn-primary,
+  .nlh-abt2-btn-outline,
+  .nlh-dp-btn-row .nlh-dp-btn-primary,
+  .nlh-dp-btn-row .nlh-dp-btn-outline,
+  .nlh-dp-closing-actions .nlh-dp-btn-primary,
+  .nlh-dp-closing-actions .nlh-dp-btn-glass {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Dedicated Service Page photo frame */
+  .nlh-dp-media {
+    padding: 6px;
+  }
+
+  .nlh-dp-photo-frame {
+    aspect-ratio: 4 / 4.2;
+  }
+
+  .nlh-dp-photo-glass {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    padding: 13px 14px;
+  }
+
+  /* Keep Works proof strip compact 2x2 on phones */
+  .nlh-dp-proof-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .nlh-dp-proof-item {
+    padding: 13px 10px;
+  }
+
+  .nlh-dp-proof-val {
+    font-size: 20px;
+  }
+
+  .nlh-dp-proof-lbl {
+    font-size: 10px;
+  }
+
+  /* Dedicated Contact map frosted card stacking */
+  .nlh-dp-map-frame {
+    height: 300px;
+  }
+
+  .nlh-dp-map-glass {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 11px 13px;
+  }
+
+  .nlh-dp-map-dir-btn {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  /* Services Hub custom card compact padding */
+  .nlh-dp-hub-custom-card {
+    padding: 26px 20px;
+  }
+
+  .nlh-dp-hub-body {
+    padding: 22px 20px 24px;
+  }
+
+  .nlh-dp-hub-custom-title {
+    font-size: 22px;
+  }
+}
+
+/* ── Extra-Small Phones (<= 480px) ─────────────────────────────────────── */
+@media (max-width: 480px) {
+  /* Topbar: single-line ultra-clean without crowding on 360px-430px phones */
+  .nlh-topbar-socials {
+    display: none;
+  }
+
+  .nlh-topbar-emergency span:last-child {
+    font-size: 10.5px;
+  }
+
+  /* Header BBB badge compact on narrow phones */
+  .nlh-header-wrapper .nlh-bbb-img {
+    height: 38px;
+    max-height: 38px;
+    max-width: 72px;
+  }
+
+  /* Hero compact phone typography */
+  .nlh-hero-title {
+    font-size: 25px;
+  }
+
+  .nlh-hero-desc {
+    font-size: 15px;
+  }
+
+  /* Project tabs full comfort on 360px phones */
+  .nlh-projects-section .e-n-tab-title {
+    padding: 8px 8px;
+    font-size: 11.5px;
+    gap: 6px;
+  }
+
+  .nlh-projects-section .nlh-tab-count {
+    display: none;
+  }
+
+  .nlh-projects-view-more-btn {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  /* Reviews marquee slides fit 360px screens comfortably */
+  .nlh-rev-marquee-slide {
+    flex: 0 0 282px;
+    width: 282px;
+    padding: 0 7px;
+  }
+
+  /* Dedicated Reviews leave button full-width */
+  .nlh-dp-review-head-right .nlh-dp-btn-primary {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Chaty floating widget: compact corner button, hide bubble so it never covers CTAs */
+  .chaty-widget-root {
+    right: 14px;
+    bottom: 16px;
+  }
+
+  .chaty-cta-bubble {
+    display: none;
+  }
+}
