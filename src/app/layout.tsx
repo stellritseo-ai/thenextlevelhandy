@@ -1,25 +1,10 @@
 import React from "react";
 import type { Metadata } from "next";
-import { Inter, Roboto } from "next/font/google";
 import siteData from "@/data/siteData.json";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ChatyWidget from "@/components/ChatyWidget";
 import "./globals.css";
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  display: "swap",
-  variable: "--font-inter",
-});
-
-const roboto = Roboto({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
-  display: "swap",
-  variable: "--font-roboto",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://thenextlevelhandymanllc.com"),
@@ -43,7 +28,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${roboto.variable}`}>
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Roboto:wght@400;500;700&display=swap"
+        />
+      </head>
       <body className="nlh-site-body">
         <Header />
         <main id="content" className="site-main">
