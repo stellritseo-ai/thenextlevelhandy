@@ -56,13 +56,11 @@ export default function Header() {
   }, [mobileOpen]);
 
   return (
-    <header
-      className={`nlh-header-wrapper${isScrolled ? " is-sticky" : ""}`}
-    >
-      <div className="nlh-header-inner-root">
-        {/* ==================================================================
-            1. TOP ANNOUNCEMENT BAR (Midnight Navy matching electrical)
-            ================================================================== */}
+    <>
+      {/* ==================================================================
+          1. TOP ANNOUNCEMENT BAR (Scrolls away naturally; non-sticky)
+          ================================================================== */}
+      <div className="nlh-topbar-shell">
         <div
           className="elementor-element elementor-element-fcaf027 e-flex e-con-boxed e-con e-parent nlh-topbar nlh-topbar-premium"
           data-id="fcaf027"
@@ -134,11 +132,16 @@ export default function Header() {
             </div>
           </div>
         </div>
+      </div>
 
-        {/* ==================================================================
-            2. MAIN NAVIGATION ROW
-            ================================================================== */}
-        <div className="nlh-main-nav" data-element_type="container">
+      {/* ==================================================================
+          2. STICKY MAIN NAVIGATION HEADER (Only the menu section sticks)
+          ================================================================== */}
+      <header
+        className={`nlh-header-wrapper${isScrolled ? " is-sticky" : ""}`}
+      >
+        <div className="nlh-header-inner-root">
+          <div className="nlh-main-nav" data-element_type="container">
           <div className="nlh-main-nav-inner">
             {/* Logo */}
             <div className="nlh-logo-wrap" data-elementor-id="f713fe4">
@@ -532,7 +535,8 @@ export default function Header() {
             </div>
           </div>
         </aside>
-      </div>
-    </header>
+        </div>
+      </header>
+    </>
   );
 }
