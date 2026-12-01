@@ -35,28 +35,33 @@ function getAutocomplete(field: ElementorFormField): string | undefined {
   if (label.includes("last name")) return "family-name";
   if (label === "name" || label.includes("full name")) return "name";
   if (field.field_type === "email" || label.includes("email")) return "email";
-  if (
-    field.field_type === "tel" ||
-    label.includes("phone")
-  )
-    return "tel";
+  if (field.field_type === "tel" || label.includes("phone")) return "tel";
   if (label.includes("address")) return "street-address";
   return undefined;
 }
 
+function getSelectOptions(field: ElementorFormField): string[] {
+  if (field.field_type !== "select" || !field.field_options) return [];
+  return field.field_options
+    .split("\n")
+    .map((o) => o.trim())
+    .filter(Boolean);
+}
+
 export default function ContactEstimateForm({
-  formName = "New Form",
+  formName = "Website Contact Form",
   fields,
   buttonText = "Send Now",
   buttonAlign = "stretch",
   buttonSize = "sm",
-  successMessage = "Your submission was successful.",
-  errorMessage = "Your submission failed because of an error.",
+  successMessage = "Thank you! Your submission was received. We will contact you shortly.",
+  errorMessage = "Your submission failed because of an error. Please try again or call (815) 401-2059.",
   requiredMessage = "This field is required.",
 }: ContactEstimateFormProps) {
   const formUid = useId();
   const formRef = useRef<HTMLFormElement>(null);
   const [values, setValues] = useState<Record<string, string>>({});
+  const [honeypot, setHoneypot] = useState("");
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [touched, setTouched] = useState<Record<string, boolean>>({});
   const [submitting, setSubmitting] = useState(false);
@@ -64,6 +69,16 @@ export default function ContactEstimateForm({
     type: "success" | "error";
     text: string;
   } | null>(null);
+
+  const getFieldValue = (field: ElementorFormField): string => {
+    const key = field.custom_id || field._id;
+    if (values[key] !== undefined) return values[key];
+    if (field.field_type === "select") {
+      const opts = getSelectOptions(field);
+      return opts[0] || "";
+    }
+    return "";
+  };
 
   const validateField = (field: ElementorFormField, rawVal: string): string => {
     const val = (rawVal || "").trim();
@@ -95,8 +110,9 @@ export default function ContactEstimateForm({
 
   const handleBlur = (field: ElementorFormField) => {
     const key = field.custom_id || field._id;
-    if (!touched[key] && !values[key]) return;
-    const err = validateField(field, values[key] || "");
+    const currentVal = getFieldValue(field);
+    if (!touched[key] && !currentVal) return;
+    const err = validateField(field, currentVal);
     if (err) {
       setErrors((prev) => ({ ...prev, [key]: err }));
     }
@@ -108,15 +124,30 @@ export default function ContactEstimateForm({
 
     const nextErrors: Record<string, string> = {};
     let firstInvalidId: string | null = null;
+    const normalizedValues: Record<string, string> = {};
+    const labeledFields: { label: string; value: string }[] = [];
+    let replyTo = "";
 
     for (const f of fields) {
       const key = f.custom_id || f._id;
-      const err = validateField(f, values[key] || "");
+      const val = getFieldValue(f).trim();
+      const err = validateField(f, val);
       if (err) {
         nextErrors[key] = err;
         if (!firstInvalidId) {
           firstInvalidId = `${formUid}-${key}`;
         }
+      }
+      normalizedValues[key] = val;
+      const label =
+        f.field_label ||
+        (f.field_type === "select" ? "Select Service" : f.placeholder) ||
+        key;
+      if (val) {
+        labeledFields.push({ label, value: val });
+      }
+      if (!replyTo && (f.field_type === "email" || /email/i.test(label)) && val) {
+        replyTo = val;
       }
     }
 
@@ -133,15 +164,31 @@ export default function ContactEstimateForm({
       const res = await fetch("/api/contact/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ formName, values }),
+        body: JSON.stringify({
+          formName,
+          pageUrl: typeof window !== "undefined" ? window.location.href : "",
+          replyTo,
+          honeypot,
+          labeledFields,
+          values: normalizedValues,
+        }),
       });
-      if (res.ok) {
+      const json = (await res.json().catch(() => null)) as {
+        ok?: boolean;
+        message?: string;
+      } | null;
+
+      if (res.ok && json?.ok !== false) {
         setStatus({ type: "success", text: successMessage });
         setValues({});
+        setHoneypot("");
         setErrors({});
         setTouched({});
       } else {
-        setStatus({ type: "error", text: errorMessage });
+        setStatus({
+          type: "error",
+          text: json?.message || errorMessage,
+        });
       }
     } catch {
       setStatus({ type: "error", text: errorMessage });
@@ -160,6 +207,29 @@ export default function ContactEstimateForm({
       noValidate
       onSubmit={handleSubmit}
     >
+      {/* Hidden honeypot for spam bots */}
+      <div
+        aria-hidden="true"
+        style={{
+          position: "absolute",
+          left: "-9999px",
+          width: "1px",
+          height: "1px",
+          overflow: "hidden",
+        }}
+      >
+        <label htmlFor={`${formUid}-company-website`}>Company Website</label>
+        <input
+          id={`${formUid}-company-website`}
+          name="company_website"
+          type="text"
+          tabIndex={-1}
+          autoComplete="off"
+          value={honeypot}
+          onChange={(e) => setHoneypot(e.target.value)}
+        />
+      </div>
+
       <div className="elementor-form-fields-wrapper elementor-labels-above">
         {fields.map((field) => {
           const key = field.custom_id || field._id;
@@ -170,7 +240,10 @@ export default function ContactEstimateForm({
           const isReq = field.required === "true" || field.required === "yes";
           const visibleLabel = field.field_label;
           const accessibleLabel =
-            visibleLabel || field.placeholder || key || "Field";
+            visibleLabel ||
+            (ftype === "select" ? "Select Service" : field.placeholder) ||
+            key ||
+            "Field";
           const errMsg = errors[key];
           const autoComplete = getAutocomplete(field);
           const isPhone =
@@ -178,13 +251,8 @@ export default function ContactEstimateForm({
             (ftype === "number" &&
               accessibleLabel.toLowerCase().includes("phone"));
 
-          const options =
-            ftype === "select" && field.field_options
-              ? field.field_options
-                  .split("\n")
-                  .map((o) => o.trim())
-                  .filter(Boolean)
-              : [];
+          const options = getSelectOptions(field);
+          const currentVal = getFieldValue(field);
 
           return (
             <div
@@ -211,7 +279,7 @@ export default function ContactEstimateForm({
                   rows={4}
                   placeholder={field.placeholder || ""}
                   required={isReq}
-                  value={values[key] || ""}
+                  value={currentVal}
                   aria-invalid={errMsg ? "true" : undefined}
                   aria-describedby={errMsg ? errId : undefined}
                   className="elementor-field-textual elementor-field elementor-size-sm"
@@ -227,7 +295,7 @@ export default function ContactEstimateForm({
                     id={inputId}
                     name={key}
                     required={isReq}
-                    value={values[key] ?? (options[0] || "")}
+                    value={currentVal}
                     aria-invalid={errMsg ? "true" : undefined}
                     aria-describedby={errMsg ? errId : undefined}
                     className="elementor-field-textual elementor-size-sm"
@@ -256,7 +324,7 @@ export default function ContactEstimateForm({
                   spellCheck={ftype === "email" ? false : undefined}
                   placeholder={field.placeholder || ""}
                   required={isReq}
-                  value={values[key] || ""}
+                  value={currentVal}
                   aria-invalid={errMsg ? "true" : undefined}
                   aria-describedby={errMsg ? errId : undefined}
                   className="elementor-field elementor-size-sm elementor-field-textual"

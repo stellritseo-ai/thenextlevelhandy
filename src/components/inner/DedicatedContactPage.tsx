@@ -104,7 +104,10 @@ export default function DedicatedContactPage({
   // Ensure every form field displays a clean label on dedicated contact/estimate pages
   const enrichedFields = data.formFields.map((f) => ({
     ...f,
-    field_label: f.field_label || f.placeholder || f.custom_id,
+    field_label:
+      f.field_label ||
+      (f.field_type === "select" ? "Select Service" : f.placeholder) ||
+      f.custom_id,
   }));
 
   return (
@@ -230,7 +233,7 @@ export default function DedicatedContactPage({
 
               <div className="nlh-con2-form-wrap">
                 <ContactEstimateForm
-                  formName={data.formName}
+                  formName={isEstimate ? "Free Estimate Form" : "Contact Us Form"}
                   fields={enrichedFields}
                   buttonText={data.formButtonText || "Send Message"}
                   buttonAlign="stretch"
