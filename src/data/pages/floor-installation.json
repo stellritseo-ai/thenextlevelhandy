@@ -1,0 +1,875 @@
+[
+  {
+    "id": "1598e6ba",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "background_background": "classic",
+      "background_image": {
+        "url": "/images/broad.jpg",
+        "id": 644,
+        "size": "",
+        "alt": "",
+        "source": "library"
+      }
+    },
+    "elements": [
+      {
+        "id": "3fb56218",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_align_items": "center",
+          "padding": {
+            "unit": "px",
+            "top": "60",
+            "right": "0",
+            "bottom": "60",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "60b10996",
+            "elType": "widget",
+            "settings": {
+              "heading_typography_typography": "custom",
+              "heading_typography_font_family": "Inter",
+              "heading_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "heading_typography_font_weight": "800",
+              "heading_typography_text_decoration": "none",
+              "__globals__": {
+                "heading_color": "globals/colors?id=accent"
+              },
+              "heading_text_align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "hfe-site-title"
+          },
+          {
+            "id": "7269b2ed",
+            "elType": "widget",
+            "settings": {
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Inter",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "title_typography_font_weight": "700",
+              "__globals__": {
+                "title_color": "globals/colors?id=accent"
+              }
+            },
+            "elements": [],
+            "widgetType": "page-title"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "f3eeab3",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "03b6da4",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "d7d815a",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "margin": {
+                "unit": "px",
+                "top": "50",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "c3daf62",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 62.091
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "_flex_size": "none",
+                  "_element_width": "initial"
+                },
+                "elements": [
+                  {
+                    "id": "b3c31d4",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Expert Floor Installation & Replacement with 30 Years of Precision Craftsmanship",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 33,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "800",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 48,
+                        "sizes": []
+                      },
+                      "align_mobile": "center",
+                      "typography_font_size_mobile": {
+                        "unit": "px",
+                        "size": 23,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "37f3ae8",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p class=\"ds-markdown-paragraph\">The foundation of a beautiful room starts from the ground up. At The <strong>Next Level Handyman LLC</strong>, we provide professional\u00a0<strong>flooring installation and replacement services</strong>\u00a0that combine aesthetic vision with technical expertise. Owner\u00a0<strong>Ken Farris</strong>\u00a0brings\u00a0<strong>three decades of hands-on experience</strong>\u00a0to every project, ensuring your new floors are installed with meticulous attention to detail, proper preparation, and lasting durability for your home or business.</p><p class=\"ds-markdown-paragraph\">As your\u00a0<strong>licensed, insured, and BBB Accredited</strong>\u00a0flooring installer, we handle a wide range of materials and complexities. From removing old flooring and preparing the subfloor to executing a flawless, level installation, we treat every floor as a showcase of our commitment to quality workmanship in the Bradley area.</p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 16,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 33,
+                        "sizes": []
+                      },
+                      "_margin": {
+                        "unit": "px",
+                        "top": "-11",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      },
+                      "align_mobile": "center"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  },
+                  {
+                    "id": "a3e5784",
+                    "elType": "widget",
+                    "settings": {
+                      "text": "Get a Free Flooring Installation Estimate",
+                      "selected_icon": {
+                        "value": "icon icon-screen",
+                        "library": "ekiticons"
+                      },
+                      "icon_indent": {
+                        "unit": "px",
+                        "size": 10,
+                        "sizes": []
+                      },
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "button_box_shadow_box_shadow_type": "yes",
+                      "border_border": "solid",
+                      "border_width": {
+                        "unit": "px",
+                        "top": "1",
+                        "right": "1",
+                        "bottom": "1",
+                        "left": "1",
+                        "isLinked": true
+                      },
+                      "border_radius": {
+                        "unit": "px",
+                        "top": "6",
+                        "right": "6",
+                        "bottom": "6",
+                        "left": "6",
+                        "isLinked": true
+                      },
+                      "text_padding": {
+                        "unit": "px",
+                        "top": "15",
+                        "right": "25",
+                        "bottom": "15",
+                        "left": "25",
+                        "isLinked": false
+                      },
+                      "__globals__": {
+                        "background_color": "globals/colors?id=primary",
+                        "button_background_hover_color": "globals/colors?id=secondary"
+                      },
+                      "align_mobile": "center",
+                      "typography_font_size_mobile": {
+                        "unit": "px",
+                        "size": 15,
+                        "sizes": []
+                      },
+                      "text_padding_mobile": {
+                        "unit": "px",
+                        "top": "10",
+                        "right": "10",
+                        "bottom": "10",
+                        "left": "10",
+                        "isLinked": true
+                      },
+                      "link": {
+                        "url": "tel:(708) 551-8296",
+                        "is_external": "",
+                        "nofollow": "",
+                        "custom_attributes": ""
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "button"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "35e33f4",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "39d9415",
+                    "elType": "widget",
+                    "settings": {
+                      "image": {
+                        "id": 882,
+                        "url": "/images/floor.jpg",
+                        "alt": "",
+                        "source": "library",
+                        "size": ""
+                      },
+                      "image_size": "full",
+                      "width": {
+                        "unit": "%",
+                        "size": 100,
+                        "sizes": []
+                      },
+                      "height": {
+                        "unit": "%",
+                        "size": 100,
+                        "sizes": []
+                      },
+                      "height_tablet": {
+                        "unit": "%",
+                        "size": "",
+                        "sizes": []
+                      },
+                      "height_mobile": {
+                        "unit": "%",
+                        "size": "",
+                        "sizes": []
+                      },
+                      "image_border_radius": {
+                        "unit": "px",
+                        "top": "10",
+                        "right": "10",
+                        "bottom": "10",
+                        "left": "10",
+                        "isLinked": true
+                      },
+                      "motion_fx_motion_fx_scrolling": "yes",
+                      "motion_fx_translateY_effect": "yes",
+                      "motion_fx_translateY_affectedRange": {
+                        "unit": "%",
+                        "size": "",
+                        "sizes": {
+                          "start": 0,
+                          "end": 67
+                        }
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "image"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "27a7590",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "278eeda",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "fb27042",
+            "elType": "widget",
+            "settings": {
+              "title": "Why Choose Our Floor Installation Services?",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "cd61cad",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>30 Years of Installation Mastery:</strong>\u00a0Proper installation prevents costly issues like buckling, gaps, and premature wear. Our decades of experience ensure your floors are installed correctly the first time.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Material Expertise:</strong>\u00a0We understand the unique requirements of different flooring types, from the expansion needs of hardwood to the precise cutting of luxury vinyl plank.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Subfloor Specialists:</strong>\u00a0The key to a long-lasting floor is a perfect foundation. We expertly assess, level, and prepare your subfloor to meet manufacturer specifications.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Efficiency &amp; Cleanliness:</strong>\u00a0We minimize disruption with organized workflows, precise cutting, and thorough daily cleanup.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Full-Service Solution:</strong>\u00a0We handle the entire project\u2014from furniture moving and old floor removal to new installation, trim work, and final cleanup.</p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "1cdbe21",
+            "elType": "widget",
+            "settings": {
+              "title": "Our Comprehensive Flooring Services",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "62ef5d9",
+            "elType": "widget",
+            "settings": {
+              "editor": "<h3><strong>Professional Installation of All Flooring Types</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Hardwood Flooring:</strong>\u00a0Solid and engineered hardwood installation, including nail-down, glue-down, and floating methods.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Luxury Vinyl Plank (LVP) &amp; Tile (LVT):</strong>\u00a0Expert installation of waterproof, click-lock, and glue-down vinyl systems.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Laminate Flooring:</strong>\u00a0Durable, cost-effective floating floor installations.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Tile &amp; Stone Flooring:</strong>\u00a0Precise installation of ceramic, porcelain, and natural stone tile with proper underlayment and grouting.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Carpet Installation:</strong>\u00a0Professional stretching, seaming, and installation with new padding.</p></li></ul><h3><strong>Flooring Repair &amp; Preparation</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Subfloor Repair &amp; Leveling:</strong>\u00a0Fixing squeaks, replacing damaged sections, and using self-leveling compounds for a perfect base.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Flooring Removal:</strong>\u00a0Safe and efficient removal of old carpet, tile, vinyl, or hardwood.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Trim &amp; Transition Work:</strong>\u00a0Installing matching baseboards, quarter-round, and transition strips for a finished, professional look.</p></li></ul><h3><strong>Specialized Flooring Projects</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Whole-House Flooring Updates</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Basement &amp; Concrete Subfloor Installations</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Radiant Heat Floor System Prep &amp; Installation</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Water-Damaged Floor Repair &amp; Replacement</strong></p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "c995f0f",
+            "elType": "widget",
+            "settings": {
+              "title": "The Next Level Floor Installation Process",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "c8b081a",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\"><strong>1. On-Site Assessment &amp; Material Consultation</strong><br />Ken will visit your property in\u00a0<strong>Bradley, Bourbonnais, Kankakee</strong>, or the surrounding area to measure your space, assess the subfloor condition, and discuss your material options, lifestyle needs, and budget.</p><p class=\"ds-markdown-paragraph\"><strong>2. Detailed Proposal &amp; Preparation Plan</strong><br />You\u2019ll receive a clear, written estimate that includes all labor, material recommendations, and a project timeline. We\u2019ll outline any necessary subfloor preparation work.</p><p class=\"ds-markdown-paragraph\"><strong>3. Professional Preparation &amp; Installation</strong><br />Our skilled team executes with precision:</p><ul><li><p class=\"ds-markdown-paragraph\"><strong>Careful furniture moving and floor protection.</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Complete removal of existing flooring</strong>\u00a0(if needed).</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Critical subfloor preparation:</strong>\u00a0cleaning, leveling, and moisture testing.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Expert installation</strong>\u00a0using the proper tools and techniques for your chosen material.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Precise cutting and fitting</strong>\u00a0around cabinetry, doorways, and obstacles.</p></li></ul><p class=\"ds-markdown-paragraph\"><strong>4. Final Trim, Cleanup, &amp; Inspection</strong><br />We install new trim and transitions, perform a thorough cleaning, and walk you through the finished installation to ensure your complete satisfaction.</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "522b988",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "6f8b3e5",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "b546706",
+            "elType": "widget",
+            "settings": {
+              "gallery": [
+                {
+                  "id": 897,
+                  "url": "/images/floor1.jpg"
+                },
+                {
+                  "id": 899,
+                  "url": "/images/floor2.jpg"
+                },
+                {
+                  "id": 900,
+                  "url": "/images/floor3.jpg"
+                },
+                {
+                  "id": 901,
+                  "url": "/images/floor4.jpg"
+                }
+              ],
+              "galleries": [
+                {
+                  "gallery_title": "New Gallery",
+                  "_id": "6c52d22"
+                }
+              ],
+              "thumbnail_image_size": "medium_large",
+              "show_all_galleries_label": "All"
+            },
+            "elements": [],
+            "widgetType": "gallery"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "210f0cd",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "0c5fcfb",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "f596e5b",
+            "elType": "widget",
+            "settings": {
+              "title": "Benefits of Professional Floor Installation\n",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 28,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "62d8f33",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>Longevity &amp; Warranty Protection:</strong>\u00a0Correct installation preserves your flooring warranty and ensures decades of use.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Enhanced Beauty &amp; Value:</strong>\u00a0Flawless installation showcases your flooring choice and increases your property\u2019s appeal.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Proper Function &amp; Safety:</strong>\u00a0Eliminates tripping hazards, ensures stability, and prevents moisture-related failures.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Time &amp; Stress Savings:</strong>\u00a0Avoid the costly mistakes and frustration of DIY installation.</p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "f1c458c",
+            "elType": "widget",
+            "settings": {
+              "title": "Serving the Greater Bradley Area",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "10e5db0",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">We install beautiful, durable floors for homeowners and businesses throughout our\u00a0<strong>20-mile service radius from Bradley, IL</strong>, including:<br /><strong>Bradley, Bourbonnais, Kankakee, Manteno, Momence, Herscher, Grant Park, Aroma Park, Bonfield, Chebanse, St. Anne</strong>, and all surrounding Northern Illinois communities.</p><hr />",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "676ae30",
+            "elType": "widget",
+            "settings": {
+              "title": "Don\u2019t Let Poor Installation Undermine Your Investment",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 24,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "840303e",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">High-quality flooring is a significant investment. Protect it with an installation that guarantees performance, beauty, and durability. Trust the experience and skill that only a seasoned professional can provide.</p><p class=\"ds-markdown-paragraph\"><strong>We build the foundation for beautiful rooms.</strong></p><hr />",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "d374fd2",
+            "elType": "widget",
+            "settings": {
+              "title": "Contact Your Local Flooring Installation Experts",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 24,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "ebf991c",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">Ready to transform your space from the ground up? Contact Ken Farris for a professional consultation.</p><p class=\"ds-markdown-paragraph\"><strong>\ud83d\udcde Call for a Free, Precise Measurement &amp; Quote:<a href=\"tel:(708) 551-8296\"> (708) 551-8296</a></strong><br /><strong>\ud83d\udce7 Email:\u00a0<a href=\"mailto:thenextlevelhandymanllc@gmail.com\">thenextlevelhandymanllc@gmail.com</a></strong><br /><strong>\ud83d\udd58 Hours: Monday - Saturday, 8:00 AM - 4:00 PM</strong><br /><strong>\ud83d\udccd Expert Floor Installation for the Bradley Region</strong></p><p class=\"ds-markdown-paragraph\"><em><strong>Licensed &amp; Insured Flooring Installer \u2022 BBB Accredited \u2022 Quality Craftsmanship \u2022 Free Estimates &amp; Measurements</strong></em></p><p class=\"ds-markdown-paragraph\">\u00a0</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

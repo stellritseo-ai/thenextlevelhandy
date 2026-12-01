@@ -1,0 +1,948 @@
+[
+  {
+    "id": "7e6efe10",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "background_background": "classic",
+      "background_image": {
+        "url": "/images/broad.jpg",
+        "id": 644,
+        "size": "",
+        "alt": "",
+        "source": "library"
+      }
+    },
+    "elements": [
+      {
+        "id": "18c141ef",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_align_items": "center",
+          "padding": {
+            "unit": "px",
+            "top": "60",
+            "right": "0",
+            "bottom": "60",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "44833d20",
+            "elType": "widget",
+            "settings": {
+              "heading_typography_typography": "custom",
+              "heading_typography_font_family": "Inter",
+              "heading_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "heading_typography_font_weight": "800",
+              "heading_typography_text_decoration": "none",
+              "__globals__": {
+                "heading_color": "globals/colors?id=accent"
+              },
+              "heading_text_align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "hfe-site-title"
+          },
+          {
+            "id": "53afa406",
+            "elType": "widget",
+            "settings": {
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Inter",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "title_typography_font_weight": "700",
+              "__globals__": {
+                "title_color": "globals/colors?id=accent"
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "page-title"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "8e31467",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "047690f",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "2e0beda",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "margin": {
+                "unit": "px",
+                "top": "50",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "7c7ca15",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 62.091
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "_flex_size": "none",
+                  "_element_width": "initial"
+                },
+                "elements": [
+                  {
+                    "id": "6bfc207",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Expert Window Replacement & Installation for Enhanced Comfort & Efficiency",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 33,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "800",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 48,
+                        "sizes": []
+                      },
+                      "align_mobile": "center",
+                      "typography_font_size_mobile": {
+                        "unit": "px",
+                        "size": 21,
+                        "sizes": []
+                      },
+                      "typography_line_height_mobile": {
+                        "unit": "em",
+                        "size": 1.5,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "e2d531e",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p class=\"ds-markdown-paragraph\">Drafty, outdated windows compromise your home's comfort, energy bills, and aesthetic appeal. At The Next Level Handyman LLC, we provide professional\u00a0<strong>window installation and replacement services</strong>\u00a0that deliver immediate improvements in insulation, noise reduction, and property value. With\u00a0<strong>over 30 years of hands-on experience</strong>, owner\u00a0<strong>Ken Farris</strong>\u00a0ensures your new windows are installed with precision craftsmanship, proper sealing, and meticulous attention to detail for lasting performance.</p><p class=\"ds-markdown-paragraph\">We are your\u00a0<strong>licensed, insured, and BBB Accredited</strong>\u00a0local experts for window projects of all scopes\u2014from replacing a single window to upgrading your entire home. We work with quality window brands and provide expert installation that maximizes their energy-saving potential.</p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 16,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 33,
+                        "sizes": []
+                      },
+                      "_margin": {
+                        "unit": "px",
+                        "top": "-11",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      },
+                      "align_mobile": "center"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  },
+                  {
+                    "id": "e50140d",
+                    "elType": "widget",
+                    "settings": {
+                      "text": "Get a Free Window Replacement Estimate",
+                      "selected_icon": {
+                        "value": "icon icon-screen",
+                        "library": "ekiticons"
+                      },
+                      "icon_indent": {
+                        "unit": "px",
+                        "size": 10,
+                        "sizes": []
+                      },
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "button_box_shadow_box_shadow_type": "yes",
+                      "border_border": "solid",
+                      "border_width": {
+                        "unit": "px",
+                        "top": "1",
+                        "right": "1",
+                        "bottom": "1",
+                        "left": "1",
+                        "isLinked": true
+                      },
+                      "border_radius": {
+                        "unit": "px",
+                        "top": "6",
+                        "right": "6",
+                        "bottom": "6",
+                        "left": "6",
+                        "isLinked": true
+                      },
+                      "text_padding": {
+                        "unit": "px",
+                        "top": "15",
+                        "right": "25",
+                        "bottom": "15",
+                        "left": "25",
+                        "isLinked": false
+                      },
+                      "__globals__": {
+                        "background_color": "globals/colors?id=primary",
+                        "button_background_hover_color": "globals/colors?id=secondary"
+                      },
+                      "align_mobile": "center",
+                      "typography_font_size_mobile": {
+                        "unit": "px",
+                        "size": 15,
+                        "sizes": []
+                      },
+                      "text_padding_mobile": {
+                        "unit": "px",
+                        "top": "10",
+                        "right": "10",
+                        "bottom": "10",
+                        "left": "10",
+                        "isLinked": true
+                      },
+                      "link": {
+                        "url": "tel:(708) 551-8296",
+                        "is_external": "",
+                        "nofollow": "",
+                        "custom_attributes": ""
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "button"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "33e78c6",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "b61f8ec",
+                    "elType": "widget",
+                    "settings": {
+                      "image": {
+                        "id": 825,
+                        "url": "/images/win.jpg",
+                        "alt": "",
+                        "source": "library",
+                        "size": ""
+                      },
+                      "image_size": "full",
+                      "width": {
+                        "unit": "%",
+                        "size": 100,
+                        "sizes": []
+                      },
+                      "height": {
+                        "unit": "%",
+                        "size": 68,
+                        "sizes": []
+                      },
+                      "height_tablet": {
+                        "unit": "%",
+                        "size": "",
+                        "sizes": []
+                      },
+                      "height_mobile": {
+                        "unit": "%",
+                        "size": "",
+                        "sizes": []
+                      },
+                      "image_border_radius": {
+                        "unit": "px",
+                        "top": "10",
+                        "right": "10",
+                        "bottom": "10",
+                        "left": "10",
+                        "isLinked": true
+                      },
+                      "motion_fx_motion_fx_scrolling": "yes",
+                      "motion_fx_translateY_effect": "yes",
+                      "motion_fx_translateY_affectedRange": {
+                        "unit": "%",
+                        "size": "",
+                        "sizes": {
+                          "start": 0,
+                          "end": 67
+                        }
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "image"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "784e413",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "margin": {
+        "unit": "px",
+        "top": "-250",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "ed83e56",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "51306e1",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "63ef420",
+                "elType": "widget",
+                "settings": {
+                  "title": "Why Choose Our Window Installation Services?",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 34,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "27fd442",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>30 Years of Precision Installation:</strong>\u00a0Proper installation is critical to window performance. Our decades of experience ensure a perfect, weather-tight fit that prevents drafts and moisture damage.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Energy Efficiency Experts:</strong>\u00a0We help you select and install windows that will significantly reduce your heating and cooling costs.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Respect for Your Home:</strong>\u00a0We treat your property with care, protecting interiors during installation and performing thorough cleanup.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Full-Service Solution:</strong>\u00a0We handle the entire process\u2014from removal of old units and proper framing prep to flawless installation of new windows and final interior/exterior trim work.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Warranty Protection:</strong>\u00a0Our professional installation protects and often extends the manufacturer's warranty on your new windows.</p></li></ul>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-11",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "178606a",
+                "elType": "widget",
+                "settings": {
+                  "title": "Our Comprehensive Window Services",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 34,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "44a4a4e",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<h3><strong>Replacement Window Installation</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Full-Frame Replacement:</strong>\u00a0Ideal for older homes or when changing window styles, involving complete removal down to the studs.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Insert (Pocket) Installation:</strong>\u00a0Installing a new window into the existing frame, a less invasive and often faster option for structurally sound openings.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Whole-House Window Upgrades:</strong>\u00a0Coordinated replacement of multiple windows for uniform look and maximum energy savings.</p></li></ul><h3><strong>New Construction Window Installation</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Window Installation in New Additions or Remodels</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Proper Flashing &amp; Weatherproofing</strong>\u00a0to building code standards</p></li></ul><h3><strong>Specialty Window &amp; Door Services</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Bay &amp; Bow Window Installation</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Picture &amp; Sliding Window Installation</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Storm Window &amp; Screen Installation/Repair</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Exterior Trim &amp; Siding Repair</strong>\u00a0around window openings</p></li></ul>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-11",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "6d2ed10",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "ac51d77",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "e44ef8c",
+            "elType": "widget",
+            "settings": {
+              "gallery": [
+                {
+                  "id": 833,
+                  "url": "/images/win1.jpg"
+                },
+                {
+                  "id": 834,
+                  "url": "/images/win2.jpg"
+                },
+                {
+                  "id": 835,
+                  "url": "/images/win3.jpg"
+                },
+                {
+                  "id": 836,
+                  "url": "/images/win4.jpg"
+                }
+              ],
+              "galleries": [
+                {
+                  "gallery_title": "New Gallery",
+                  "_id": "a9005f3"
+                }
+              ],
+              "aspect_ratio": "4:3",
+              "thumbnail_image_size": "full",
+              "show_all_galleries_label": "All"
+            },
+            "elements": [],
+            "widgetType": "gallery"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "79ed51f",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "margin": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "73ac776",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "79578ce",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "290dafc",
+                "elType": "widget",
+                "settings": {
+                  "title": "The Next Level Window Installation Process",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 34,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "59a6eda",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\"><strong>1. Free In-Home Assessment &amp; Measurement</strong><br />Ken will visit your home in\u00a0<strong>Bradley, Bourbonnais, Kankakee</strong>, or the surrounding area to assess your current windows, discuss your goals (energy savings, ease of use, aesthetics), and take precise measurements for an accurate quote.</p><p class=\"ds-markdown-paragraph\"><strong>2. Transparent Proposal &amp; Product Selection</strong><br />You'll receive a detailed, written estimate that includes all costs. We can provide guidance on selecting the right window styles (double-hung, casement, sliding) and energy-efficient features for your home and budget.</p><p class=\"ds-markdown-paragraph\"><strong>3. Professional Installation Day</strong><br />Our trained team arrives on time and prepared:</p><ul><li><p class=\"ds-markdown-paragraph\"><strong>Careful Removal</strong>\u00a0of existing windows with minimal disruption.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Meticulous Preparation</strong>\u00a0of the opening, ensuring it is clean, level, and square.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Expert Installation &amp; Sealing:</strong>\u00a0Windows are leveled, shimmed, secured, and sealed with premium caulking and flashing to prevent air/water infiltration.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Interior &amp; Exterior Finishing:</strong>\u00a0Installation of interior trim and completion of exterior siding or brick molding for a polished look.</p></li></ul><p class=\"ds-markdown-paragraph\"><strong>4. Final Inspection &amp; Cleanup</strong><br />We conduct a thorough operational check of each window, ensure a perfect seal, and clean the work area completely, leaving you with beautiful, functional windows.</p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-11",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "a8368db",
+                "elType": "widget",
+                "settings": {
+                  "title": "Benefits of Professional Window Installation",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 34,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "f026860",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>Lower Utility Bills:</strong>\u00a0High-performance windows reduce heat transfer.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Enhanced Comfort:</strong>\u00a0Eliminate cold spots and drafts.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Reduced Noise:</strong>\u00a0Enjoy a quieter, more peaceful home interior.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Increased Home Value &amp; Curb Appeal:</strong>\u00a0Modern windows dramatically improve your home's appearance.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Easy Operation &amp; Maintenance:</strong>\u00a0New windows open smoothly and are designed for easy cleaning.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>UV Protection:</strong>\u00a0Protect your floors and furnishings from sun fading.</p></li></ul>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-11",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "801db01",
+                "elType": "widget",
+                "settings": {
+                  "title": "Serving the Greater Bradley Area\n",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 34,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "58bfb19",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p>We install and replace windows for homeowners and businesses throughout our\u00a0<strong>20-mile service radius from Bradley, IL</strong>, including:<br /><strong>Bradley, Bourbonnais, Kankakee, Manteno, Momence, Herscher, Grant Park, Aroma Park, Bonfield, Chebanse</strong>, and all surrounding Northern Illinois communities.</p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-11",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "13c06f5",
+                "elType": "widget",
+                "settings": {
+                  "title": "Stop Wasting Energy & Money on Old Windows",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 34,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "7252d9b",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\">Inefficient windows are a constant drain on your wallet and comfort. With professional installation from The Next Level Handyman LLC, you can enjoy a more comfortable home, lower energy bills, and a beautiful update that lasts for decades.</p><p class=\"ds-markdown-paragraph\"><strong>We install confidence, pane by pane.</strong></p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-11",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "0260651",
+                "elType": "widget",
+                "settings": {
+                  "title": "Contact Your Local Window Experts",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 34,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "c19f14c",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\">Ready to see the difference quality windows can make? Contact Ken Farris for a consultation.</p><p class=\"ds-markdown-paragraph\"><strong>\ud83d\udcde Call for a Free, No-Obligation Quote: <a href=\"tel:(708) 551-8296\">(708) 551-8296</a></strong><br /><strong>\ud83d\udce7 Email:\u00a0<a href=\"mailto:thenextlevelhandymanllc@gmail.com\">thenextlevelhandymanllc@gmail.com</a></strong><br /><strong>\ud83d\udd58 Hours: Monday - Saturday, 8:00 AM - 4:00 PM</strong><br /><strong>\ud83d\udccd Expert Window Installation for the Bradley Region</strong></p><p class=\"ds-markdown-paragraph\"><em><strong>Licensed &amp; Insured Window Installer \u2022 BBB Accredited \u2022 Quality Materials \u2022 Free Measurements &amp; Estimates</strong></em></p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-11",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

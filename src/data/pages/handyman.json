@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "193a452d",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "background_background": "classic",
+      "background_image": {
+        "url": "/images/broad.jpg",
+        "id": 644,
+        "size": "",
+        "alt": "",
+        "source": "library"
+      }
+    },
+    "elements": [
+      {
+        "id": "2ec81a55",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_align_items": "center",
+          "padding": {
+            "unit": "px",
+            "top": "60",
+            "right": "0",
+            "bottom": "60",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "2056fa19",
+            "elType": "widget",
+            "settings": {
+              "heading_typography_typography": "custom",
+              "heading_typography_font_family": "Inter",
+              "heading_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "heading_typography_font_weight": "800",
+              "heading_typography_text_decoration": "none",
+              "__globals__": {
+                "heading_color": "globals/colors?id=accent"
+              },
+              "heading_text_align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "hfe-site-title"
+          },
+          {
+            "id": "e85dad4",
+            "elType": "widget",
+            "settings": {
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Inter",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "title_typography_font_weight": "700",
+              "__globals__": {
+                "title_color": "globals/colors?id=accent"
+              }
+            },
+            "elements": [],
+            "widgetType": "page-title"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "c335345",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "margin": {
+        "unit": "px",
+        "top": "50",
+        "right": "0",
+        "bottom": "10",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "1046195",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "row"
+        },
+        "elements": [
+          {
+            "id": "b9ce8ba",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "%",
+                "size": 62.091
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_size": "none",
+              "_element_width": "initial"
+            },
+            "elements": [
+              {
+                "id": "c88a46c",
+                "elType": "widget",
+                "settings": {
+                  "title": "Your Trusted Local Handyman for Over 30 Years",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 29,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "442e0e1",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\">When you need a skilled professional you can count on for home repairs, maintenance, and installations, look no further than The Next Level Handyman LLC. For three decades, owner\u00a0<strong>Ken Farris</strong>\u00a0has been the reliable solution for homeowners and businesses across the Bradley area, bringing expert craftsmanship and honest service to every job\u2014big or small.</p><p class=\"ds-markdown-paragraph\">As your\u00a0<strong>licensed, insured, and BBB Accredited</strong>\u00a0local handyman, we combine extensive experience with a commitment to quality that ensures your project is completed right the first time. No task is too minor for our attention, and no detail is overlooked.</p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-11",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "align_mobile": "center"
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "bc94e8f",
+                "elType": "widget",
+                "settings": {
+                  "text": "Call Ken Today for Your Free Estimate",
+                  "selected_icon": {
+                    "value": "icon icon-screen",
+                    "library": "ekiticons"
+                  },
+                  "icon_indent": {
+                    "unit": "px",
+                    "size": 10,
+                    "sizes": []
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "button_box_shadow_box_shadow_type": "yes",
+                  "border_border": "solid",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "1",
+                    "right": "1",
+                    "bottom": "1",
+                    "left": "1",
+                    "isLinked": true
+                  },
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "6",
+                    "right": "6",
+                    "bottom": "6",
+                    "left": "6",
+                    "isLinked": true
+                  },
+                  "text_padding": {
+                    "unit": "px",
+                    "top": "15",
+                    "right": "25",
+                    "bottom": "15",
+                    "left": "25",
+                    "isLinked": false
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=primary",
+                    "button_background_hover_color": "globals/colors?id=secondary"
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 15,
+                    "sizes": []
+                  },
+                  "text_padding_mobile": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "link": {
+                    "url": "",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "__dynamic__": {
+                    "link": "[elementor-tag id=\"8466546\" name=\"contact-url\" settings=\"%7B%22link_type%22%3A%22tel%22%2C%22tel_number%22%3A%22(708)%20551-8296%22%7D\"]"
+                  }
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "5b9a494",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "df1c147",
+                "elType": "widget",
+                "settings": {
+                  "image": {
+                    "id": 705,
+                    "url": "/images/handy.jpg",
+                    "alt": "",
+                    "source": "library",
+                    "size": ""
+                  },
+                  "image_size": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  },
+                  "height": {
+                    "unit": "%",
+                    "size": 63,
+                    "sizes": []
+                  },
+                  "height_tablet": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": []
+                  },
+                  "height_mobile": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": []
+                  },
+                  "image_border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "motion_fx_motion_fx_scrolling": "yes",
+                  "motion_fx_translateY_effect": "yes",
+                  "motion_fx_translateY_affectedRange": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": {
+                      "start": 0,
+                      "end": 67
+                    }
+                  }
+                },
+                "elements": [],
+                "widgetType": "image"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "1210c53",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "margin": {
+        "unit": "px",
+        "top": "-250",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "43e1726",
+        "elType": "container",
+        "settings": {
+          "content_width": "full"
+        },
+        "elements": [
+          {
+            "id": "2096e74",
+            "elType": "widget",
+            "settings": {
+              "title": "Why Choose Us as Your Go-To Handyman?",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "6996cc1",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>30 Years of Hands-On Experience:</strong>\u00a0Ken has seen and solved it all, from simple fixes to complex repairs.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Licensed, Insured &amp; Bonded:</strong>\u00a0Your home and your peace of mind are protected.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Honest, Upfront Pricing:</strong>\u00a0We provide clear, detailed quotes with no hidden fees.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Reliable &amp; Punctual:</strong>\u00a0We respect your time and show up ready to work.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Residential &amp; Commercial:</strong>\u00a0We serve both homes and businesses with the same high standard.</p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "023acdf",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "2343a96",
+        "elType": "widget",
+        "settings": {
+          "gallery": [
+            {
+              "id": 719,
+              "url": "/images/h1.jpg"
+            },
+            {
+              "id": 720,
+              "url": "/images/h2.jpg"
+            },
+            {
+              "id": 721,
+              "url": "/images/h3.jpg"
+            },
+            {
+              "id": 722,
+              "url": "/images/h4.jpg"
+            }
+          ],
+          "galleries": [
+            {
+              "gallery_title": "New Gallery",
+              "_id": "a6558c5"
+            }
+          ],
+          "aspect_ratio": "4:3",
+          "show_all_galleries_label": "All"
+        },
+        "elements": [],
+        "widgetType": "gallery"
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "be20aad",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "margin": {
+        "unit": "px",
+        "top": "11",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "9ebe2c5",
+        "elType": "container",
+        "settings": {
+          "content_width": "full"
+        },
+        "elements": [
+          {
+            "id": "4786e65",
+            "elType": "widget",
+            "settings": {
+              "title": "Our Comprehensive Handyman Services",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "d74d241",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p>We are your single-call solution for a wide range of repair and installation needs. Our expertise ensures every job is handled with precision and care.</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "a774f99",
+            "elType": "widget",
+            "settings": {
+              "title": "Repairs & Maintenance",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "4e9ffef",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>Drywall Repair:</strong>\u00a0Patching, texturing, and complete drywall services.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Door Repair &amp; Installation:</strong>\u00a0Fixing sticking doors, replacing hardware, and installing new interior/exterior doors.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>General Home Repairs:</strong>\u00a0Leaky faucets, squeaky floors, loose railings, and all those nagging \"honey-do\" list items.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Tile &amp; Grout Repair:</strong>\u00a0Fixing cracked tiles or regrouting to refresh your space.</p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "7c5df7f",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "boxed_width": {
+        "unit": "px",
+        "size": 1213,
+        "sizes": []
+      }
+    },
+    "elements": [
+      {
+        "id": "e8af5b1",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "width": {
+            "unit": "px",
+            "size": 1400,
+            "sizes": []
+          },
+          "flex_justify_content": "center",
+          "background_color": "#F5F5F5",
+          "border_radius": {
+            "unit": "px",
+            "top": "20",
+            "right": "20",
+            "bottom": "20",
+            "left": "20",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "55",
+            "right": "0",
+            "bottom": "55",
+            "left": "0",
+            "isLinked": false
+          },
+          "background_image": {
+            "url": "/images/process-bg.png",
+            "id": 287,
+            "size": "",
+            "alt": "",
+            "source": "library"
+          },
+          "background_position": "center center",
+          "background_repeat": "no-repeat",
+          "background_size": "cover",
+          "background_background": "classic",
+          "_flex_align_self": "center"
+        },
+        "elements": [
+          {
+            "id": "8797aee",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_align_items": "center"
+            },
+            "elements": [
+              {
+                "id": "4d69f64",
+                "elType": "widget",
+                "settings": {
+                  "title": "Book Your Free On-Site Estimate<Br>\nToday",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 35,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "__globals__": {
+                    "title_color": "globals/colors?id=accent"
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "8493789",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p>Transform your property with professional, thorough craftsmanship\u2014delivered by</p><p>our licensed, insured, and experienced specialists.</p>",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-8",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "_padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=accent"
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "6dfc754",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "%",
+                "size": 94,
+                "sizes": []
+              },
+              "flex_direction": "row",
+              "flex_justify_content": "center",
+              "margin": {
+                "unit": "px",
+                "top": "-1",
+                "right": "-1",
+                "bottom": "-1",
+                "left": "-1",
+                "isLinked": true
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_align_self": "center"
+            },
+            "elements": [
+              {
+                "id": "08d433c",
+                "elType": "widget",
+                "settings": {
+                  "text": "Book My Free Estimate",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "button"
+              },
+              {
+                "id": "029320c",
+                "elType": "widget",
+                "settings": {
+                  "text": "Call (708) 551-8296",
+                  "selected_icon": {
+                    "value": "icon icon-phone-call1",
+                    "library": "ekiticons"
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "500",
+                  "background_color": "#FFFFFF47",
+                  "__globals__": {
+                    "background_color": ""
+                  }
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "99038ad",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "margin": {
+        "unit": "px",
+        "top": "11",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "a7fe244",
+        "elType": "container",
+        "settings": {
+          "content_width": "full"
+        },
+        "elements": [
+          {
+            "id": "337a661",
+            "elType": "widget",
+            "settings": {
+              "title": "Installations & Assembly",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "11f6790",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>Appliance Installation:</strong>\u00a0Safe and proper setup of washers, dryers, dishwashers, and more.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Window Installation:</strong>\u00a0Replacing old, drafty windows with new, energy-efficient models.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Shelving &amp; Storage Solutions:</strong>\u00a0Custom shelving units, closet organizers, and garage storage systems.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Fixture &amp; Hardware Installation:</strong>\u00a0Mounting TVs, installing light fixtures, ceiling fans, and cabinet hardware.</p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "8990f35",
+            "elType": "widget",
+            "settings": {
+              "title": "Small Project Expertise",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 27,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "3f7d474",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>Porch &amp; Deck Maintenance:</strong>\u00a0Repairing railings, replacing boards, and ensuring safety.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Minor Plumbing &amp; Electrical:</strong>\u00a0Tackling basic tasks like replacing fixtures or switches (as per code).</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Preparing Your Home:</strong>\u00a0Handyman services to get your home ready for sale or an event.</p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "8a42461",
+            "elType": "widget",
+            "settings": {
+              "title": "The Next Level Handyman Process",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "51537c0",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\"><strong>1. Free, Detailed Consultation &amp; Quote</strong><br />Call us at\u00a0<strong>(708) 551-8296</strong>\u00a0to discuss your project. We'll listen to your needs, ask the right questions, and schedule a time to view the job in person at your home or business in\u00a0<strong>Bradley, Bourbonnais, Kankakee</strong>, or the surrounding area. You\u2019ll receive a transparent, written estimate with no obligation.</p><p class=\"ds-markdown-paragraph\"><strong>2. Scheduled, Punctual Service</strong><br />Once you approve the estimate, we schedule your service at a time that works for you. Our team arrives\u00a0<strong>on time, fully equipped</strong>, and ready to work efficiently while respecting your property.</p><p class=\"ds-markdown-paragraph\"><strong>3. Quality Completion &amp; Clean-Up</strong><br />We perform the job to the highest standard, ensuring you are satisfied with the results. We believe the job isn't done until we've\u00a0<strong>cleaned up our work area</strong>\u00a0and you are happy with the finished project.</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "b27610f",
+            "elType": "widget",
+            "settings": {
+              "title": "Serving the Greater Bradley Area",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "2d10512",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">We are proud to be the trusted local handyman for communities throughout a\u00a0<strong>20-mile radius of Bradley, IL</strong>. This includes:<br /><strong>Bradley, Bourbonnais, Kankakee, Manteno, Momence, Herscher, Grant Park, Aroma Park, Bonfield, Chebanse, St. Anne</strong>, and nearby towns.</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "6166e8b",
+            "elType": "widget",
+            "settings": {
+              "title": "Don't Let Small Problems Become Big Headaches",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "1453a11",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">A minor repair, when left unaddressed, can lead to costly damage and inconvenience. With The Next Level Handyman LLC, you have a proactive partner to maintain and improve your property.</p><p class=\"ds-markdown-paragraph\"><strong>We handle the repairs, so you can enjoy your home.</strong></p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "2a807eb",
+            "elType": "widget",
+            "settings": {
+              "title": "Contact Your Local Handyman Expert Today",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "381065e",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">For reliable, skilled, and trustworthy handyman services backed by\u00a0<strong>30 years of community trust</strong>, contact Ken Farris at The Next Level Handyman LLC.</p><p class=\"ds-markdown-paragraph\"><strong>\ud83d\udcde Call or Text for a Fast Quote: <a href=\"tel:(708) 551-8296\">(708) 551-8296</a></strong><br /><strong>\ud83d\udce7 Email:\u00a0<a href=\"mailto:thenextlevelhandymanllc@gmail.com\">thenextlevelhandymanllc@gmail.com</a></strong><br /><strong>\ud83d\udd58 Hours: Monday - Saturday, 8:00 AM - 4:00 PM</strong><br /><strong>\ud83d\udccd Proudly Serving Bradley, IL &amp; Surrounding Communities</strong></p><p class=\"ds-markdown-paragraph\"><em><strong>Licensed \u2022 Insured \u2022 Bonded \u2022 BBB Accredited \u2022 Free Estimates</strong></em></p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

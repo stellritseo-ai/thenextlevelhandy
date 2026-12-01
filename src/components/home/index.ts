@@ -1,0 +1,13 @@
+export { default as Header } from "../Header";
+export { default as HeroSection } from "./HeroSection";
+export { default as WelcomeSection } from "./WelcomeSection";
+export { default as ServicesSection } from "./ServicesSection";
+export { default as ProcessSection } from "./ProcessSection";
+export { default as RecentProjectSection } from "./RecentProjectSection";
+export { default as WhyChooseUsSection } from "./WhyChooseUsSection";
+export { default as CtaSection } from "./CtaSection";
+export { default as ReviewsSection } from "./ReviewsSection";
+export { default as ServiceAreasSection } from "./ServiceAreasSection";
+export { default as FaqsSection } from "./FaqsSection";
+export { default as ContactSection } from "./ContactSection";
+export { default as Footer } from "../Footer";

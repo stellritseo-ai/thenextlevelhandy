@@ -1,0 +1,326 @@
+[
+  {
+    "id": "1e9c7ae0",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "background_background": "classic",
+      "background_image": {
+        "url": "/images/broad.jpg",
+        "id": 644,
+        "size": "",
+        "alt": "",
+        "source": "library"
+      }
+    },
+    "elements": [
+      {
+        "id": "2b3e7f57",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_align_items": "center",
+          "padding": {
+            "unit": "px",
+            "top": "60",
+            "right": "0",
+            "bottom": "60",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "35e6ed7a",
+            "elType": "widget",
+            "settings": {
+              "heading_typography_typography": "custom",
+              "heading_typography_font_family": "Inter",
+              "heading_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "heading_typography_font_weight": "800",
+              "heading_typography_text_decoration": "none",
+              "__globals__": {
+                "heading_color": "globals/colors?id=accent"
+              },
+              "heading_text_align_mobile": "center",
+              "heading_typography_font_size_mobile": {
+                "unit": "px",
+                "size": 32,
+                "sizes": []
+              },
+              "heading_typography_line_height_mobile": {
+                "unit": "em",
+                "size": 1.6,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "hfe-site-title"
+          },
+          {
+            "id": "276c98d1",
+            "elType": "widget",
+            "settings": {
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Inter",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "title_typography_font_weight": "700",
+              "__globals__": {
+                "title_color": "globals/colors?id=accent"
+              },
+              "align_mobile": "center",
+              "title_typography_font_size_mobile": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "page-title"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "f4a18cc",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "full",
+      "width": {
+        "unit": "%",
+        "size": 100,
+        "sizes": []
+      },
+      "flex_align_items": "center",
+      "margin": {
+        "unit": "px",
+        "top": "20",
+        "right": "0",
+        "bottom": "20",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "20c76c7",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 98,
+            "sizes": []
+          },
+          "flex_direction": "row",
+          "background_background": "classic",
+          "background_color": "#F4F4F4",
+          "padding": {
+            "unit": "px",
+            "top": "20",
+            "right": "20",
+            "bottom": "20",
+            "left": "20",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "d502060",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "%",
+                "size": 56
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_size": "none",
+              "_element_width": "initial"
+            },
+            "elements": [
+              {
+                "id": "e46b962",
+                "elType": "widget",
+                "settings": {
+                  "title": "The Best Handyman Near Me in Bradley, IL: 30 Years of Trusted Service",
+                  "header_size": "h1",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 42,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "142fb9d",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p>You don't need to search any farther if you're looking for a trustworthy <a href=\"/2026/03/30/handyman-near-me-bradley-il/\">handyman in Bradley, Illinois</a>. The Next Level Handyman LLC is the community's go-to specialist for everything from small repairs to large renovations thanks to its thirty years of experience.</p>\n<p>We are aware of the residences in Bradley and the Kankakee County region. We bring accuracy, professionalism, and decades of experience to every project, whether you own a newer construction close to the Riverfront or a historic home near North Schuyler Avenue.</p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 37,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "2567c60",
+                "elType": "widget",
+                "settings": {
+                  "title": "Our Comprehensive Services in Bradley, IL:",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700"
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "a939b2a",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\">We aren\u2019t just a handyman service; we are a full-service\u00a0<strong>General Contractor</strong>. This means we handle the small to-do lists and the large-scale remodels with the same level of dedication.</p>\n<ul>\n<li>\n<p class=\"ds-markdown-paragraph\"><strong>Handyman Services:</strong>\u00a0From fixing leaky faucets to repairing drywall holes, no job is too small.</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\"><strong>Kitchen Remodel:</strong>\u00a0Transform your cooking space with modern cabinets, countertops, and lighting.</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\"><strong>Bathroom Remodel:</strong>\u00a0Increase your home\u2019s value with luxury tile, walk-in showers, and efficient fixtures.</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\"><strong>Floor Installation:</strong>\u00a0Expert installation of hardwood, laminate, luxury vinyl plank (LVP), and tile.</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\"><strong>Drywall Contractors:</strong>\u00a0Seamless drywall installation, texturing, and repair.</p>\n</li>\n<li>\n<p class=\"ds-markdown-paragraph\"><strong>Window Installation:</strong>\u00a0Energy-efficient window replacements to save on heating and cooling costs.</p>\n</li>\n</ul>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 37,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "89f5856",
+                "elType": "widget",
+                "settings": {
+                  "title": "Ready to take your home to the next level?\n\n",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700"
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "5dd92c0",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\">Call us today to schedule your free estimate:<br />\ud83d\udcde\u00a0<strong>(708) 551-8296</strong><br />\ud83d\udce7\u00a0<strong>thenextlevelhandymanllc@gmail.com</strong></p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 37,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "560574a",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "998e768",
+                "elType": "widget",
+                "settings": {
+                  "image": {
+                    "url": "/images/handy.jpg",
+                    "id": 1488,
+                    "size": "",
+                    "alt": "Handyman Near Me in Bradley",
+                    "source": "library"
+                  },
+                  "image_size": "full",
+                  "sticky": "top",
+                  "sticky_on": [
+                    "desktop"
+                  ],
+                  "sticky_parent": "yes",
+                  "caption_source": "attachment"
+                },
+                "elements": [],
+                "widgetType": "image"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

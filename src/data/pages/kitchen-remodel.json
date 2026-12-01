@@ -1,0 +1,806 @@
+[
+  {
+    "id": "3381af55",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "background_background": "classic",
+      "background_image": {
+        "url": "/images/broad.jpg",
+        "id": 644,
+        "size": "",
+        "alt": "",
+        "source": "library"
+      }
+    },
+    "elements": [
+      {
+        "id": "7b8137b8",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_align_items": "center",
+          "padding": {
+            "unit": "px",
+            "top": "60",
+            "right": "0",
+            "bottom": "60",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "2f2c8be",
+            "elType": "widget",
+            "settings": {
+              "heading_typography_typography": "custom",
+              "heading_typography_font_family": "Inter",
+              "heading_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "heading_typography_font_weight": "800",
+              "heading_typography_text_decoration": "none",
+              "__globals__": {
+                "heading_color": "globals/colors?id=accent"
+              },
+              "heading_text_align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "hfe-site-title"
+          },
+          {
+            "id": "c101276",
+            "elType": "widget",
+            "settings": {
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Inter",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "title_typography_font_weight": "700",
+              "__globals__": {
+                "title_color": "globals/colors?id=accent"
+              }
+            },
+            "elements": [],
+            "widgetType": "page-title"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "ca9a08c",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "59a90e7",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "margin": {
+            "unit": "px",
+            "top": "50",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "f22f160",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "%",
+                "size": 62.091
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_size": "none",
+              "_element_width": "initial"
+            },
+            "elements": [
+              {
+                "id": "60b9db9",
+                "elType": "widget",
+                "settings": {
+                  "title": "Design & Build Your Dream Kitchen with 30 Years of Expert Craftsmanship",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "3619934",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\">The kitchen is the heart of your home\u2014a space for cooking, gathering, and creating memories. At The Next Level Handyman LLC, we specialize in transforming outdated, inefficient kitchens into stunning, highly functional centers of your home. Owner\u00a0<strong>Ken Farris</strong>\u00a0combines\u00a0<strong>three decades of remodeling mastery</strong>\u00a0with a meticulous eye for detail, guiding you through a seamless process from initial design to the final, breathtaking reveal.</p><p class=\"ds-markdown-paragraph\">As your\u00a0<strong>licensed, insured, and BBB Accredited</strong>\u00a0general contractor, we manage every aspect of your kitchen remodel. From custom cabinetry and countertop installation to precise plumbing, electrical, and flooring work, we ensure superior craftsmanship that enhances both your daily life and your home\u2019s value in the Bradley community.</p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-11",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "align_mobile": "center"
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "3683b0c",
+                "elType": "widget",
+                "settings": {
+                  "text": "Start Your Kitchen Transformation with a Free Consultation",
+                  "selected_icon": {
+                    "value": "icon icon-screen",
+                    "library": "ekiticons"
+                  },
+                  "icon_indent": {
+                    "unit": "px",
+                    "size": 10,
+                    "sizes": []
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "button_box_shadow_box_shadow_type": "yes",
+                  "border_border": "solid",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "1",
+                    "right": "1",
+                    "bottom": "1",
+                    "left": "1",
+                    "isLinked": true
+                  },
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "6",
+                    "right": "6",
+                    "bottom": "6",
+                    "left": "6",
+                    "isLinked": true
+                  },
+                  "text_padding": {
+                    "unit": "px",
+                    "top": "15",
+                    "right": "25",
+                    "bottom": "15",
+                    "left": "25",
+                    "isLinked": false
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=primary",
+                    "button_background_hover_color": "globals/colors?id=secondary"
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 15,
+                    "sizes": []
+                  },
+                  "text_padding_mobile": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "link": {
+                    "url": "tel:(708) 551-8296",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  }
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "b763636",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "b8c0f07",
+                "elType": "widget",
+                "settings": {
+                  "image": {
+                    "id": 850,
+                    "url": "/images/kit.jpg",
+                    "alt": "",
+                    "source": "library",
+                    "size": ""
+                  },
+                  "image_size": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  },
+                  "height": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  },
+                  "height_tablet": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": []
+                  },
+                  "height_mobile": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": []
+                  },
+                  "image_border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "motion_fx_motion_fx_scrolling": "yes",
+                  "motion_fx_translateY_effect": "yes",
+                  "motion_fx_translateY_affectedRange": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": {
+                      "start": 0,
+                      "end": 67
+                    }
+                  }
+                },
+                "elements": [],
+                "widgetType": "image"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "8dccd2d",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "eacc9cb",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "281405f",
+            "elType": "widget",
+            "settings": {
+              "title": "Why Trust Us With Your Kitchen Remodel?",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "7bf6177",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>End-to-End Project Leadership:</strong>\u00a0Ken serves as your single point of contact, expertly coordinating all trades\u2014carpenters, electricians, plumbers, and tilers\u2014for a smooth, stress-free experience.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>30 Years of Practical Design Insight:</strong>\u00a0Beyond construction, we offer valuable layout and material advice honed from hundreds of successful projects, helping you avoid common pitfalls and maximize your investment.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Quality That Lasts:</strong>\u00a0We don\u2019t cut corners. Our installations are built to withstand daily use, using proven techniques and quality materials.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Transparent Communication &amp; Scheduling:</strong>\u00a0You\u2019ll receive a detailed timeline and regular updates. We respect your home and your time, maintaining a clean worksite and clear expectations throughout.</p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "b0ead1f",
+            "elType": "widget",
+            "settings": {
+              "title": "Our Comprehensive Kitchen Remodeling Services",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 24,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "014ee49",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">We handle complete overhauls and strategic partial updates to match your vision and budget.</p><h3><strong>Full-Scale Kitchen Remodeling</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Complete Gut &amp; Renovation:</strong>\u00a0Starting from the studs for a total transformation.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Layout Reconfiguration:</strong>\u00a0Removing walls, moving plumbing, redesigning the work triangle, and expanding space.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Custom Kitchen Design &amp; Build:</strong>\u00a0Tailoring every element to your cooking style and storage needs.</p></li></ul><h3><strong>Expert Craftsmanship &amp; Installation</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Custom &amp; Pre-Fabricated Cabinetry:</strong>\u00a0Expert installation, including built-in pantries, islands, and specialty storage solutions.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Countertop Installation:</strong>\u00a0Precise templating and installation of quartz, granite, laminate, and butcher block.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Professional Backsplash &amp; Tile Work:</strong>\u00a0From classic subway tile to intricate mosaic patterns with flawless waterproofing.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Flooring Installation:</strong>\u00a0Hardwood, luxury vinyl plank, tile, and other durable kitchen flooring.</p></li></ul><h3><strong>Kitchen Systems &amp; Finishing</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Appliance Installation &amp; Integration:</strong>\u00a0Including gas line hookups, venting, and setup for ranges, dishwashers, and refrigerators.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Plumbing &amp; Lighting Upgrades:</strong>\u00a0Installing modern faucets, sinks, lighting fixtures, and under-cabinet lighting.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Trim, Molding, &amp; Final Millwork:</strong>\u00a0The details that define a professionally finished kitchen.</p></li></ul><hr />",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "c4a182d",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "a73dee6",
+        "elType": "container",
+        "settings": {
+          "content_width": "full"
+        },
+        "elements": [
+          {
+            "id": "adb8ae9",
+            "elType": "widget",
+            "settings": {
+              "gallery": [
+                {
+                  "id": 858,
+                  "url": "/images/kit1.jpg"
+                },
+                {
+                  "id": 860,
+                  "url": "/images/kit2.jpg"
+                },
+                {
+                  "id": 861,
+                  "url": "/images/kit3.jpg"
+                },
+                {
+                  "id": 862,
+                  "url": "/images/kit4.jpg"
+                }
+              ],
+              "galleries": [
+                {
+                  "gallery_title": "New Gallery",
+                  "_id": "bc70d48"
+                }
+              ],
+              "aspect_ratio": "4:3",
+              "thumbnail_image_size": "medium_large",
+              "show_all_galleries_label": "All"
+            },
+            "elements": [],
+            "widgetType": "gallery"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "105de80",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "c3f9395",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "a0a61ce",
+            "elType": "widget",
+            "settings": {
+              "title": "The Next Level Kitchen Remodel Process",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "8e57bdd",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\"><strong>1. Vision &amp; Discovery Meeting</strong><br />We sit down in your current kitchen to understand your needs, desires, and budget. We discuss workflow, style, and how you dream of using the space.</p><p class=\"ds-markdown-paragraph\"><strong>2. Detailed Planning &amp; Transparent Proposal</strong><br />Ken creates a detailed scope of work, including design sketches, material selections, and a fixed-price quote. There are no hidden fees\u2014just a clear roadmap for your project.</p><p class=\"ds-markdown-paragraph\"><strong>3. Pre-Construction Preparation</strong><br />We help you order materials, secure any necessary permits, and establish a project timeline. We set up temporary kitchen solutions to minimize disruption.</p><p class=\"ds-markdown-paragraph\"><strong>4. Precision Construction &amp; Installation</strong><br />Our skilled team executes the plan with care:</p><ul><li><p class=\"ds-markdown-paragraph\"><strong>Professional demolition</strong>\u00a0and site protection.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Rough-in work</strong>\u00a0for electrical, plumbing, and HVAC.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Framing, drywall, and insulation.</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Cabinet, countertop, and appliance installation.</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Finishing touches</strong>\u00a0of painting, trim, fixtures, and flooring.</p></li></ul><p class=\"ds-markdown-paragraph\"><strong>5. Final Walkthrough &amp; Kitchen Reveal</strong><br />We conduct a thorough inspection and cleaning, then walk you through your stunning new kitchen, ensuring every detail meets your complete satisfaction.</p><hr />",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "f5b795b",
+            "elType": "widget",
+            "settings": {
+              "title": "Serving the Greater Bradley Area",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "d1e5455",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p>We design and build beautiful, functional kitchens for homeowners throughout our\u00a0<strong>20-mile service radius from Bradley, IL</strong>, including:<br /><strong>Bradley, Bourbonnais, Kankakee, Manteno, Momence, Herscher, Grant Park, Aroma Park</strong>, and all surrounding communities in Kankakee County.</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "fb1effd",
+            "elType": "widget",
+            "settings": {
+              "title": "Invest in the Heart of Your Home",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "50d57c8",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">A well-executed kitchen remodel is one of the smartest investments you can make, improving your daily routine and delivering an exceptional return on investment. Trust a local expert with a proven track record to bring reliability, skill, and vision to your project.</p><p class=\"ds-markdown-paragraph\"><strong>We don\u2019t just build kitchens; we build the center of your home.</strong></p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "89813bf",
+            "elType": "widget",
+            "settings": {
+              "title": "Ready to Create Your Dream Kitchen?\n",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "dc21a77",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">Contact Ken Farris today to begin the journey to a kitchen you\u2019ll love for years to come.</p><p class=\"ds-markdown-paragraph\"><strong>\ud83d\udcde Call to Schedule Your Free In-Home Design Consultation: <a href=\"tel:(708) 551-8296\">(708) 551-8296</a></strong><br /><strong>\ud83d\udce7 Email:\u00a0<a href=\"mailto:thenextlevelhandymanllc@gmail.com\">thenextlevelhandymanllc@gmail.com</a></strong><br /><strong>\ud83d\udd58 Hours: Monday - Saturday, 8:00 AM - 4:00 PM</strong><br /><strong>\ud83d\udccd Proudly Remodeling Kitchens Across the Bradley Region</strong></p><p class=\"ds-markdown-paragraph\"><em><strong>Licensed General Contractor \u2022 Fully Insured &amp; Bonded \u2022 BBB Accredited \u2022 Free Detailed Quotes</strong></em></p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

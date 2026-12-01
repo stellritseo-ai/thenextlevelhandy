@@ -1,0 +1,906 @@
+[
+  {
+    "id": "510b04b9",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "background_background": "classic",
+      "background_image": {
+        "url": "/images/broad.jpg",
+        "id": 644,
+        "size": "",
+        "alt": "",
+        "source": "library"
+      }
+    },
+    "elements": [
+      {
+        "id": "6157f751",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_align_items": "center",
+          "padding": {
+            "unit": "px",
+            "top": "60",
+            "right": "0",
+            "bottom": "60",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "20e9b85",
+            "elType": "widget",
+            "settings": {
+              "heading_typography_typography": "custom",
+              "heading_typography_font_family": "Inter",
+              "heading_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "heading_typography_font_weight": "800",
+              "heading_typography_text_decoration": "none",
+              "__globals__": {
+                "heading_color": "globals/colors?id=accent"
+              },
+              "heading_text_align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "hfe-site-title"
+          },
+          {
+            "id": "7ef64c11",
+            "elType": "widget",
+            "settings": {
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Inter",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "title_typography_font_weight": "700",
+              "__globals__": {
+                "title_color": "globals/colors?id=accent"
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "page-title"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "70776d2",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "7eb2aee",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "margin": {
+            "unit": "px",
+            "top": "50",
+            "right": "0",
+            "bottom": "10",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "36b42a6",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "%",
+                "size": 62.091
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_size": "none",
+              "_element_width": "initial"
+            },
+            "elements": [
+              {
+                "id": "d2f0053",
+                "elType": "widget",
+                "settings": {
+                  "title": "Your Trusted Partner for Complete Project Management & Construction",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 29,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 20,
+                    "sizes": []
+                  },
+                  "typography_line_height_mobile": {
+                    "unit": "em",
+                    "size": 1.5,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "128f07e",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\">When your vision requires more than a simple repair\u2014when you\u2019re planning a major renovation, an addition, or a full-scale remodel\u2014you need a seasoned professional to bring it all together. The Next Level Handyman LLC, led by owner\u00a0<strong>Ken Farris</strong>, provides expert\u00a0<strong>General Contracting</strong>\u00a0services for both residential and commercial clients. With\u00a0<strong>30 years of experience</strong>, we manage every detail of your project from concept to completion, ensuring seamless execution, premium craftsmanship, and your complete peace of mind.</p><p class=\"ds-markdown-paragraph\">As your licensed, insured, and BBB Accredited General Contractor, we coordinate all trades, secure necessary permits, maintain strict timelines, and uphold the highest standards of quality. We transform complex projects into smooth, successful experiences.</p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-11",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "align_mobile": "center"
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "2d1cc5d",
+                "elType": "widget",
+                "settings": {
+                  "text": "Call Ken to Discuss Your Project",
+                  "selected_icon": {
+                    "value": "icon icon-screen",
+                    "library": "ekiticons"
+                  },
+                  "icon_indent": {
+                    "unit": "px",
+                    "size": 10,
+                    "sizes": []
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "button_box_shadow_box_shadow_type": "yes",
+                  "border_border": "solid",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "1",
+                    "right": "1",
+                    "bottom": "1",
+                    "left": "1",
+                    "isLinked": true
+                  },
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "6",
+                    "right": "6",
+                    "bottom": "6",
+                    "left": "6",
+                    "isLinked": true
+                  },
+                  "text_padding": {
+                    "unit": "px",
+                    "top": "15",
+                    "right": "25",
+                    "bottom": "15",
+                    "left": "25",
+                    "isLinked": false
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=primary",
+                    "button_background_hover_color": "globals/colors?id=secondary"
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 15,
+                    "sizes": []
+                  },
+                  "text_padding_mobile": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "link": {
+                    "url": "",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "__dynamic__": {
+                    "link": "[elementor-tag id=\"8466546\" name=\"contact-url\" settings=\"%7B%22link_type%22%3A%22tel%22%2C%22tel_number%22%3A%22(708)%20551-8296%22%7D\"]"
+                  }
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "ef7e45a",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "a00a8ac",
+                "elType": "widget",
+                "settings": {
+                  "image": {
+                    "id": 745,
+                    "url": "/images/gen1-2.jpg",
+                    "alt": "",
+                    "source": "library",
+                    "size": ""
+                  },
+                  "image_size": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  },
+                  "height": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  },
+                  "height_tablet": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": []
+                  },
+                  "height_mobile": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": []
+                  },
+                  "image_border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "motion_fx_motion_fx_scrolling": "yes",
+                  "motion_fx_translateY_effect": "yes",
+                  "motion_fx_translateY_affectedRange": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": {
+                      "start": 0,
+                      "end": 67
+                    }
+                  },
+                  "image_custom_dimension": {
+                    "width": "100",
+                    "height": "100"
+                  }
+                },
+                "elements": [],
+                "widgetType": "image"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "1b90c1a",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "baa726e",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "9b34456",
+            "elType": "widget",
+            "settings": {
+              "title": "Why Choose Us as Your General Contractor?",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "4bcf8b9",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>Single Point of Accountability:</strong>\u00a0Ken serves as your dedicated project manager, overseeing every phase and communicating with you directly.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Three Decades of Local Expertise:</strong>\u00a0Our deep knowledge of local building codes, quality suppliers, and skilled subcontractors in the Bradley area ensures your project is built right.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Full-Service Project Management:</strong>\u00a0We handle planning, permits, scheduling, material sourcing, labor coordination, inspections, and cleanup.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Transparent Process &amp; Pricing:</strong>\u00a0You receive detailed proposals and regular updates. No surprises, just clear communication and honest value.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Quality-Driven Leadership:</strong>\u00a0We don\u2019t just hire crews; we supervise them, guaranteeing that every aspect of the work meets our\u2014and your\u2014high standards.</p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "f2a6948",
+            "elType": "widget",
+            "settings": {
+              "title": "Our General Contracting & Major Renovation Services\n",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "7ce5249",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p>We specialize in managing and executing larger-scale projects that require coordination of multiple skilled trades.</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "1c2014a",
+            "elType": "widget",
+            "settings": {
+              "title": "Residential General Contracting",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "e56f583",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>Whole-House Remodeling &amp; Renovations</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Kitchen &amp; Bathroom Remodels:</strong>\u00a0Complete tear-outs and luxury installations.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Basement Finishing &amp; Remodeling:</strong>\u00a0Transforming unused space into livable, functional areas.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Room Additions &amp; Structural Modifications</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Full Interior &amp; Exterior Renovations</strong></p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "f3ec2c8",
+            "elType": "widget",
+            "settings": {
+              "title": "Commercial General Contracting",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "ad9a05d",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>Tenant Build-Outs &amp; Office Remodels</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Commercial Facility Repairs &amp; Upfits</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Retail Space Modifications</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Multi-Trade Project Coordination</strong></p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "4a37386",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "f4e722d",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "d78246d",
+            "elType": "widget",
+            "settings": {
+              "gallery": [
+                {
+                  "id": 757,
+                  "url": "/images/gen22.jpg"
+                },
+                {
+                  "id": 758,
+                  "url": "/images/gen33.jpg"
+                },
+                {
+                  "id": 759,
+                  "url": "/images/gen44.jpg"
+                },
+                {
+                  "id": 760,
+                  "url": "/images/gen55.jpg"
+                }
+              ],
+              "galleries": [
+                {
+                  "gallery_title": "New Gallery",
+                  "_id": "a6558c5"
+                }
+              ],
+              "aspect_ratio": "4:3",
+              "show_all_galleries_label": "All"
+            },
+            "elements": [],
+            "widgetType": "gallery"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "d61996d",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "9cd69e3",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "6cff364",
+            "elType": "widget",
+            "settings": {
+              "title": "Specialized Project Management\n",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "4d173f7",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>Door &amp; Window Replacement Projects</strong>\u00a0(whole-home)</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Comprehensive Flooring Installation</strong>\u00a0across entire properties</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Drywall &amp; Interior Finishing</strong>\u00a0for new spaces or major repairs</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Porch, Deck, &amp; Exterior Construction</strong></p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "65b6fe8",
+            "elType": "widget",
+            "settings": {
+              "title": "The Next Level General Contracting Process",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "5d666ce",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\"><strong>1. Vision &amp; Planning Consultation</strong><br />We start with an in-depth discussion of your goals, budget, and vision. Ken will assess your property, provide expert input on feasibility, and outline a clear path forward.</p><p class=\"ds-markdown-paragraph\"><strong>2. Detailed Proposal &amp; Scope of Work</strong><br />You will receive a comprehensive, written proposal that includes a detailed scope of work, transparent cost breakdown, and a projected timeline. We secure all necessary\u00a0<strong>permits and approvals</strong>.</p><p class=\"ds-markdown-paragraph\"><strong>3. Professional Project Execution</strong><br />As your general contractor, we:</p><ul><li><p class=\"ds-markdown-paragraph\"><strong>Coordinate all subcontractors</strong>\u00a0(plumbers, electricians, etc.).</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Manage material deliveries</strong>\u00a0and logistics.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Maintain daily oversight</strong>\u00a0and on-site supervision.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Ensure strict adherence</strong>\u00a0to schedule, budget, and building codes.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Conduct regular walk-throughs</strong>\u00a0with you to ensure alignment.</p></li></ul><p class=\"ds-markdown-paragraph\"><strong>4. Final Inspection &amp; Completion</strong><br />We manage all final inspections, conduct a detailed final walk-through with you to ensure 100% satisfaction, and provide a clean, finished space ready for you to enjoy.</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "796bda8",
+            "elType": "widget",
+            "settings": {
+              "title": "Serving as Your Premier General Contractor Across the Region",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "5de9aef",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p>We provide expert general contracting services throughout our\u00a0<strong>20-mile service radius from Bradley, IL</strong>, including:<br /><strong>Bradley, Bourbonnais, Kankakee, Manteno, Momence, Herscher, Grant Park, Aroma Park</strong>, and all surrounding communities in Kankakee County and Northern Illinois.</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "084c445",
+            "elType": "widget",
+            "settings": {
+              "title": "Turn Your Construction Vision into Reality\n",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "07e97ea",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">A successful large-scale project requires more than just skilled labor\u2014it requires experienced leadership, meticulous planning, and trusted execution. The Next Level Handyman LLC brings all of this to the table.</p><p class=\"ds-markdown-paragraph\"><strong>We manage the complexity, so you can envision the possibilities.</strong></p><hr />",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "eb2b352",
+            "elType": "widget",
+            "settings": {
+              "title": "Contact Us for Your General Contracting Needs",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "1c84a33",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">For a professional consultation and a detailed proposal on your next major project, contact Ken Farris. Let\u2019s build something exceptional together.</p><p class=\"ds-markdown-paragraph\"><strong>\ud83d\udcde Schedule Your Project Consultation: <a href=\"tel:(708) 551-8296\">(708) 551-8296</a></strong><br /><strong>\ud83d\udce7 Email:\u00a0<a href=\"mailto:thenextlevelhandymanllc@gmail.com\">thenextlevelhandymanllc@gmail.com</a></strong><br /><strong>\ud83d\udd58 Hours: Monday - Saturday, 8:00 AM - 4:00 PM</strong><br /><strong>\ud83d\udccd Proudly Serving as General Contractors for the Greater Bradley Area</strong></p><p class=\"ds-markdown-paragraph\"><em><strong>Licensed General Contractor \u2022 Fully Insured &amp; Bonded \u2022 BBB Accredited \u2022 Free Detailed Proposals</strong></em></p><p class=\"ds-markdown-paragraph\">\u00a0</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

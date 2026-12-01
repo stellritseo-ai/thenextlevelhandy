@@ -1,0 +1,792 @@
+[
+  {
+    "id": "35989e61",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "background_background": "classic",
+      "background_image": {
+        "url": "/images/broad.jpg",
+        "id": 644,
+        "size": "",
+        "alt": "",
+        "source": "library"
+      }
+    },
+    "elements": [
+      {
+        "id": "1fd36dc9",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_align_items": "center",
+          "padding": {
+            "unit": "px",
+            "top": "60",
+            "right": "0",
+            "bottom": "60",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "7a3753cd",
+            "elType": "widget",
+            "settings": {
+              "heading_typography_typography": "custom",
+              "heading_typography_font_family": "Inter",
+              "heading_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "heading_typography_font_weight": "800",
+              "heading_typography_text_decoration": "none",
+              "__globals__": {
+                "heading_color": "globals/colors?id=accent"
+              },
+              "heading_text_align_mobile": "center",
+              "heading_typography_font_size_mobile": {
+                "unit": "px",
+                "size": 32,
+                "sizes": []
+              },
+              "heading_typography_line_height_mobile": {
+                "unit": "em",
+                "size": 1.6,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "hfe-site-title"
+          },
+          {
+            "id": "21193efa",
+            "elType": "widget",
+            "settings": {
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Inter",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "title_typography_font_weight": "700",
+              "__globals__": {
+                "title_color": "globals/colors?id=accent"
+              },
+              "align_mobile": "center",
+              "title_typography_font_size_mobile": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "page-title"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "180de1d",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "d37ddb7",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "margin": {
+            "unit": "px",
+            "top": "60",
+            "right": "0",
+            "bottom": "60",
+            "left": "0",
+            "isLinked": false
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "c0aecac",
+            "elType": "widget",
+            "settings": {
+              "text": "Our Amazing Before & After Work",
+              "link": {
+                "url": "",
+                "is_external": "",
+                "nofollow": "",
+                "custom_attributes": ""
+              },
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "500",
+              "border_radius": {
+                "unit": "px",
+                "top": "50",
+                "right": "50",
+                "bottom": "50",
+                "left": "50",
+                "isLinked": true
+              },
+              "text_padding": {
+                "unit": "px",
+                "top": "15",
+                "right": "25",
+                "bottom": "15",
+                "left": "25",
+                "isLinked": false
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=primary",
+                "button_text_color": "globals/colors?id=accent"
+              }
+            },
+            "elements": [],
+            "widgetType": "button"
+          },
+          {
+            "id": "9356249",
+            "elType": "widget",
+            "settings": {
+              "title": "Recent Work",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_weight": "800",
+              "__globals__": {
+                "title_color": "globals/colors?id=text"
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "208cd71",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "px",
+                "size": 1440,
+                "sizes": []
+              },
+              "width_tablet": {
+                "unit": "em",
+                "size": "",
+                "sizes": []
+              },
+              "width_mobile": {
+                "unit": "em",
+                "size": "",
+                "sizes": []
+              },
+              "flex_direction": "row",
+              "margin": {
+                "unit": "px",
+                "top": "30",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_align_self": "center"
+            },
+            "elements": [
+              {
+                "id": "0c088fc",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "8efe0fd",
+                    "elType": "widget",
+                    "settings": {
+                      "pafe_before_after_image_comparison_slider_image_before": {
+                        "url": "/images/1-1.jpg",
+                        "id": 1287,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                      },
+                      "pafe_before_after_image_comparison_slider_image_after": {
+                        "url": "/images/11-2.jpg",
+                        "id": 1288,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                      },
+                      "pafe_before_after_image_comparison_slider_image_before_label": "Before",
+                      "pafe_before_after_image_comparison_slider_image_after_label": "After"
+                    },
+                    "elements": [],
+                    "widgetType": "pafe-before-after-image-comparison-slider"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "675b89a",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "2c898df",
+                    "elType": "widget",
+                    "settings": {
+                      "pafe_before_after_image_comparison_slider_image_before": {
+                        "url": "/images/2.jpg",
+                        "id": 1280,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                      },
+                      "pafe_before_after_image_comparison_slider_image_after": {
+                        "url": "/images/22.jpg",
+                        "id": 1279,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                      },
+                      "pafe_before_after_image_comparison_slider_image_before_label": "Before",
+                      "pafe_before_after_image_comparison_slider_image_after_label": "After"
+                    },
+                    "elements": [],
+                    "widgetType": "pafe-before-after-image-comparison-slider"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "efc147c",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "a9e220c",
+                    "elType": "widget",
+                    "settings": {
+                      "pafe_before_after_image_comparison_slider_image_before": {
+                        "url": "/images/3.jpg",
+                        "id": 1284,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                      },
+                      "pafe_before_after_image_comparison_slider_image_after": {
+                        "url": "/images/33.jpg",
+                        "id": 1285,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                      },
+                      "pafe_before_after_image_comparison_slider_image_before_label": "Before",
+                      "pafe_before_after_image_comparison_slider_image_after_label": "After"
+                    },
+                    "elements": [],
+                    "widgetType": "pafe-before-after-image-comparison-slider"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "595b7db",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "px",
+                "size": 1440,
+                "sizes": []
+              },
+              "width_tablet": {
+                "unit": "em",
+                "size": "",
+                "sizes": []
+              },
+              "width_mobile": {
+                "unit": "em",
+                "size": "",
+                "sizes": []
+              },
+              "flex_direction": "row",
+              "margin": {
+                "unit": "px",
+                "top": "30",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_align_self": "center"
+            },
+            "elements": [
+              {
+                "id": "7580798",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "901db17",
+                    "elType": "widget",
+                    "settings": {
+                      "pafe_before_after_image_comparison_slider_image_before": {
+                        "url": "/images/4.jpg",
+                        "id": 1293,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                      },
+                      "pafe_before_after_image_comparison_slider_image_after": {
+                        "url": "/images/44.jpg",
+                        "id": 1294,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                      },
+                      "pafe_before_after_image_comparison_slider_image_before_label": "Before",
+                      "pafe_before_after_image_comparison_slider_image_after_label": "After"
+                    },
+                    "elements": [],
+                    "widgetType": "pafe-before-after-image-comparison-slider"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "a7d88e8",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "dc582fd",
+                    "elType": "widget",
+                    "settings": {
+                      "pafe_before_after_image_comparison_slider_image_before": {
+                        "url": "/images/5.jpg",
+                        "id": 1295,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                      },
+                      "pafe_before_after_image_comparison_slider_image_after": {
+                        "url": "/images/55.jpg",
+                        "id": 1296,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                      },
+                      "pafe_before_after_image_comparison_slider_image_before_label": "Before",
+                      "pafe_before_after_image_comparison_slider_image_after_label": "After"
+                    },
+                    "elements": [],
+                    "widgetType": "pafe-before-after-image-comparison-slider"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "f7554f1",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "f1ae99b",
+                    "elType": "widget",
+                    "settings": {
+                      "pafe_before_after_image_comparison_slider_image_before": {
+                        "url": "/images/7.jpg",
+                        "id": 1297,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                      },
+                      "pafe_before_after_image_comparison_slider_image_after": {
+                        "url": "/images/77.jpg",
+                        "id": 1298,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                      },
+                      "pafe_before_after_image_comparison_slider_image_before_label": "Before",
+                      "pafe_before_after_image_comparison_slider_image_after_label": "After"
+                    },
+                    "elements": [],
+                    "widgetType": "pafe-before-after-image-comparison-slider"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "a58ccb4",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "content_width": "full",
+      "flex_justify_content": "center",
+      "flex_align_items": "center",
+      "margin": {
+        "unit": "px",
+        "top": "-40",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "b08edc1",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "width": {
+            "unit": "px",
+            "size": 1400,
+            "sizes": []
+          }
+        },
+        "elements": [
+          {
+            "id": "bd74e29",
+            "elType": "widget",
+            "settings": {
+              "gallery": [
+                {
+                  "id": 1345,
+                  "url": "/images/gggg6.jpg"
+                },
+                {
+                  "id": 1344,
+                  "url": "/images/gggg5.jpg"
+                },
+                {
+                  "id": 1343,
+                  "url": "/images/gggg4.jpg"
+                },
+                {
+                  "id": 1342,
+                  "url": "/images/gggg3.jpg"
+                },
+                {
+                  "id": 1341,
+                  "url": "/images/gggg2.jpg"
+                },
+                {
+                  "id": 1340,
+                  "url": "/images/gggg1.jpg"
+                },
+                {
+                  "id": 1330,
+                  "url": "/images/ggg1.jpg"
+                },
+                {
+                  "id": 1331,
+                  "url": "/images/ggg2.jpg"
+                },
+                {
+                  "id": 1332,
+                  "url": "/images/ggg3.jpg"
+                },
+                {
+                  "id": 1333,
+                  "url": "/images/ggg4.jpg"
+                },
+                {
+                  "id": 1334,
+                  "url": "/images/ggg5.jpg"
+                },
+                {
+                  "id": 1335,
+                  "url": "/images/ggg6.jpg"
+                },
+                {
+                  "id": 1325,
+                  "url": "/images/gg6.jpg"
+                },
+                {
+                  "id": 1324,
+                  "url": "/images/gg5.jpg"
+                },
+                {
+                  "id": 1323,
+                  "url": "/images/gg4.jpg"
+                },
+                {
+                  "id": 1322,
+                  "url": "/images/gg3.jpg"
+                },
+                {
+                  "id": 1321,
+                  "url": "/images/gg2.jpg"
+                },
+                {
+                  "id": 1320,
+                  "url": "/images/gg1.jpg"
+                },
+                {
+                  "id": 1298,
+                  "url": "/images/77.jpg"
+                },
+                {
+                  "id": 1297,
+                  "url": "/images/7.jpg"
+                },
+                {
+                  "id": 1296,
+                  "url": "/images/55.jpg"
+                },
+                {
+                  "id": 1295,
+                  "url": "/images/5.jpg"
+                },
+                {
+                  "id": 1294,
+                  "url": "/images/44.jpg"
+                },
+                {
+                  "id": 1293,
+                  "url": "/images/4.jpg"
+                },
+                {
+                  "id": 1288,
+                  "url": "/images/11-2.jpg"
+                },
+                {
+                  "id": 1287,
+                  "url": "/images/1-1.jpg"
+                },
+                {
+                  "id": 1271,
+                  "url": "/images/11.jpg"
+                },
+                {
+                  "id": 1278,
+                  "url": "/images/11-1.jpg"
+                },
+                {
+                  "id": 1279,
+                  "url": "/images/22.jpg"
+                },
+                {
+                  "id": 1280,
+                  "url": "/images/2.jpg"
+                },
+                {
+                  "id": 1284,
+                  "url": "/images/3.jpg"
+                },
+                {
+                  "id": 1285,
+                  "url": "/images/33.jpg"
+                },
+                {
+                  "id": 897,
+                  "url": "/images/floor1.jpg"
+                },
+                {
+                  "id": 882,
+                  "url": "/images/floor.jpg"
+                },
+                {
+                  "id": 899,
+                  "url": "/images/floor2.jpg"
+                },
+                {
+                  "id": 900,
+                  "url": "/images/floor3.jpg"
+                },
+                {
+                  "id": 860,
+                  "url": "/images/kit2.jpg"
+                },
+                {
+                  "id": 858,
+                  "url": "/images/kit1.jpg"
+                },
+                {
+                  "id": 836,
+                  "url": "/images/win4.jpg"
+                },
+                {
+                  "id": 850,
+                  "url": "/images/kit.jpg"
+                },
+                {
+                  "id": 811,
+                  "url": "/images/bath4.jpg"
+                },
+                {
+                  "id": 810,
+                  "url": "/images/bath3.jpg"
+                },
+                {
+                  "id": 778,
+                  "url": "/images/dry2.jpg"
+                },
+                {
+                  "id": 779,
+                  "url": "/images/dry4.jpg"
+                },
+                {
+                  "id": 780,
+                  "url": "/images/dry5.jpg"
+                },
+                {
+                  "id": 797,
+                  "url": "/images/bath.jpg"
+                },
+                {
+                  "id": 808,
+                  "url": "/images/bath1.jpg"
+                },
+                {
+                  "id": 809,
+                  "url": "/images/bath2.jpg"
+                },
+                {
+                  "id": 777,
+                  "url": "/images/dry-1.jpg"
+                },
+                {
+                  "id": 776,
+                  "url": "/images/drt1.jpg"
+                },
+                {
+                  "id": 774,
+                  "url": "/images/dry.jpg"
+                },
+                {
+                  "id": 760,
+                  "url": "/images/gen55.jpg"
+                },
+                {
+                  "id": 759,
+                  "url": "/images/gen44.jpg"
+                },
+                {
+                  "id": 758,
+                  "url": "/images/gen33.jpg"
+                },
+                {
+                  "id": 721,
+                  "url": "/images/h3.jpg"
+                },
+                {
+                  "id": 722,
+                  "url": "/images/h4.jpg"
+                },
+                {
+                  "id": 743,
+                  "url": "/images/gen1.jpg"
+                },
+                {
+                  "id": 757,
+                  "url": "/images/gen22.jpg"
+                },
+                {
+                  "id": 720,
+                  "url": "/images/h2.jpg"
+                },
+                {
+                  "id": 705,
+                  "url": "/images/handy.jpg"
+                },
+                {
+                  "id": 719,
+                  "url": "/images/h1.jpg"
+                },
+                {
+                  "id": 667,
+                  "url": "/images/ken.jpg"
+                },
+                {
+                  "id": 825,
+                  "url": "/images/win.jpg"
+                },
+                {
+                  "id": 833,
+                  "url": "/images/win1.jpg"
+                },
+                {
+                  "id": 834,
+                  "url": "/images/win2.jpg"
+                },
+                {
+                  "id": 835,
+                  "url": "/images/win3.jpg"
+                },
+                {
+                  "id": 1270,
+                  "url": "/images/1.jpg"
+                }
+              ],
+              "galleries": [
+                {
+                  "gallery_title": "New Gallery",
+                  "_id": "b4d0873"
+                }
+              ],
+              "show_all_galleries_label": "All"
+            },
+            "elements": [],
+            "widgetType": "gallery"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

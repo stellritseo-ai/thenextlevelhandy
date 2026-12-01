@@ -1,0 +1,793 @@
+[
+  {
+    "id": "44a98efc",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "background_background": "classic",
+      "background_image": {
+        "url": "/images/broad.jpg",
+        "id": 644,
+        "size": "",
+        "alt": "",
+        "source": "library"
+      }
+    },
+    "elements": [
+      {
+        "id": "1b1be8d6",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_align_items": "center",
+          "padding": {
+            "unit": "px",
+            "top": "60",
+            "right": "0",
+            "bottom": "60",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "3613dd3f",
+            "elType": "widget",
+            "settings": {
+              "heading_typography_typography": "custom",
+              "heading_typography_font_family": "Inter",
+              "heading_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "heading_typography_font_weight": "800",
+              "heading_typography_text_decoration": "none",
+              "__globals__": {
+                "heading_color": "globals/colors?id=accent"
+              },
+              "heading_text_align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "hfe-site-title"
+          },
+          {
+            "id": "47b234e5",
+            "elType": "widget",
+            "settings": {
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Inter",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "title_typography_font_weight": "700",
+              "__globals__": {
+                "title_color": "globals/colors?id=accent"
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "page-title"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "0073e9c",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "07141d3",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "margin": {
+            "unit": "px",
+            "top": "50",
+            "right": "0",
+            "bottom": "10",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "b718e85",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "width": {
+                "unit": "%",
+                "size": 62.091
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_flex_size": "none",
+              "_element_width": "initial"
+            },
+            "elements": [
+              {
+                "id": "3a81a31",
+                "elType": "widget",
+                "settings": {
+                  "title": "Expert Drywall Installation, Repair & Finishing for Over 30 Years",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 29,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "800",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 23,
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "3b4fa56",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p class=\"ds-markdown-paragraph\">From new construction to remodeling projects and everyday repairs, flawless drywall is the foundation of a beautiful interior. The Next Level Handyman LLC, led by owner\u00a0<strong>Ken Farris</strong>, provides professional drywall contracting services that combine three decades of expertise with an unwavering commitment to quality. We specialize in creating smooth, seamless walls and ceilings that elevate the look and feel of any residential or commercial space in the Bradley area.</p><p class=\"ds-markdown-paragraph\">As your\u00a0<strong>licensed, insured, and BBB Accredited</strong>\u00a0drywall contractor, we handle every phase\u2014from precise hanging and expert taping to final sanding and texture matching. We don\u2019t just cover walls; we perfect them.</p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 16,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "_margin": {
+                    "unit": "px",
+                    "top": "-11",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "align_mobile": "center"
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "6d2e70d",
+                "elType": "widget",
+                "settings": {
+                  "text": "Call for a Free Drywall Estimate",
+                  "selected_icon": {
+                    "value": "icon icon-screen",
+                    "library": "ekiticons"
+                  },
+                  "icon_indent": {
+                    "unit": "px",
+                    "size": 10,
+                    "sizes": []
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Inter",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "button_box_shadow_box_shadow_type": "yes",
+                  "border_border": "solid",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "1",
+                    "right": "1",
+                    "bottom": "1",
+                    "left": "1",
+                    "isLinked": true
+                  },
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "6",
+                    "right": "6",
+                    "bottom": "6",
+                    "left": "6",
+                    "isLinked": true
+                  },
+                  "text_padding": {
+                    "unit": "px",
+                    "top": "15",
+                    "right": "25",
+                    "bottom": "15",
+                    "left": "25",
+                    "isLinked": false
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=primary",
+                    "button_background_hover_color": "globals/colors?id=secondary"
+                  },
+                  "align_mobile": "center",
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 15,
+                    "sizes": []
+                  },
+                  "text_padding_mobile": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "link": {
+                    "url": "",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "__dynamic__": {
+                    "link": "[elementor-tag id=\"8466546\" name=\"contact-url\" settings=\"%7B%22link_type%22%3A%22tel%22%2C%22tel_number%22%3A%22(708)%20551-8296%22%7D\"]"
+                  }
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "bd3589d",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "e6d26a6",
+                "elType": "widget",
+                "settings": {
+                  "image": {
+                    "id": 774,
+                    "url": "/images/dry.jpg",
+                    "alt": "",
+                    "source": "library",
+                    "size": ""
+                  },
+                  "image_size": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  },
+                  "height": {
+                    "unit": "%",
+                    "size": 100,
+                    "sizes": []
+                  },
+                  "height_tablet": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": []
+                  },
+                  "height_mobile": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": []
+                  },
+                  "image_border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "motion_fx_motion_fx_scrolling": "yes",
+                  "motion_fx_translateY_effect": "yes",
+                  "motion_fx_translateY_affectedRange": {
+                    "unit": "%",
+                    "size": "",
+                    "sizes": {
+                      "start": 0,
+                      "end": 67
+                    }
+                  },
+                  "image_custom_dimension": {
+                    "width": "100",
+                    "height": "100"
+                  }
+                },
+                "elements": [],
+                "widgetType": "image"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "31ea871",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "0674088",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "d0d3331",
+            "elType": "widget",
+            "settings": {
+              "title": "Why Trust Us With Your Drywall Project?",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "0735cda",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>Artisan-Level Finishing:</strong>\u00a030 years of experience means we know how to achieve that perfectly smooth, ready-to-paint finish or expertly match any existing texture.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Efficiency &amp; Cleanliness:</strong>\u00a0Drywall work is messy, but our process isn't. We contain dust, manage debris, and leave your space clean.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Problem Solvers:</strong>\u00a0We expertly repair water damage, cracks, holes, and popped nails, restoring your walls to like-new condition.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Full-Service Capability:</strong>\u00a0We are equipped for both large-scale new installations and delicate, precise repairs.</p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "fdd7585",
+            "elType": "widget",
+            "settings": {
+              "title": "Our Comprehensive Drywall Services",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "2df23da",
+            "elType": "widget",
+            "settings": {
+              "editor": "<h3><strong>Drywall Installation</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>New Construction &amp; Room Additions:</strong>\u00a0Full hanging of drywall sheets for new rooms, basements, or entire homes.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Remodeling Projects:</strong>\u00a0Installing new drywall during kitchen remodels, bathroom renovations, or office build-outs.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Ceiling Drywall:</strong>\u00a0Including straight hangs, cathedral ceilings, and covering popcorn or damaged ceilings.</p></li></ul><h3><strong>Drywall Repair</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Patch Repair:</strong>\u00a0Fixing holes from door handles, accidental impacts, or removed fixtures.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Water Damage Repair:</strong>\u00a0Cutting out damaged sections, treating affected areas, and installing seamless patches.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Crack &amp; Seam Repair:</strong>\u00a0Repairing stress cracks at seams or corners and fixing popped nails/screws.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Texture Matching:</strong>\u00a0Blending repairs perfectly with your existing wall texture\u2014knockdown, orange peel, or smooth.</p></li></ul><h3><strong>Drywall Finishing</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Taping, Mudding, &amp; Sanding:</strong>\u00a0Expert application of joint tape and multiple layers of compound for invisible seams.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Skim Coating:</strong>\u00a0Applying a thin layer of joint compound over an entire wall to create a perfectly smooth surface.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Texture Application:</strong>\u00a0Applying new texture to match your home\u2019s style or to refresh an entire room.</p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "8e66eab",
+            "elType": "widget",
+            "settings": {
+              "title": "Our Drywall Process: Precision from Start to Finish\n",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "3e5a573",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\"><strong>1. Assessment &amp; Precise Quote</strong><br />We inspect the project to determine the scope, materials needed, and any preparation work. You\u2019ll receive a clear, upfront quote for the complete job.</p><p class=\"ds-markdown-paragraph\"><strong>2. Preparation &amp; Protection</strong><br />We protect your floors, furniture, and adjacent areas with drop cloths and plastic sheeting to minimize dust and debris throughout the work area.</p><p class=\"ds-markdown-paragraph\"><strong>3. Expert Execution</strong><br />Our skilled team performs the installation or repair with precision, employing techniques honed over 30 years to ensure structural integrity and a flawless base.</p><p class=\"ds-markdown-paragraph\"><strong>4. Flawless Finishing &amp; Cleanup</strong><br />We apply the finishing layers, sand to a smooth perfection, and perform a thorough cleanup, removing all dust and materials so your space is ready for paint.</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "807e32c",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "boxed_width": {
+        "unit": "%",
+        "size": 100,
+        "sizes": []
+      },
+      "boxed_width_tablet": {
+        "unit": "%",
+        "size": "",
+        "sizes": []
+      },
+      "boxed_width_mobile": {
+        "unit": "%",
+        "size": "",
+        "sizes": []
+      }
+    },
+    "elements": [
+      {
+        "id": "d2c216d",
+        "elType": "container",
+        "settings": {
+          "content_width": "full"
+        },
+        "elements": [
+          {
+            "id": "2ea94ad",
+            "elType": "widget",
+            "settings": {
+              "gallery": [
+                {
+                  "id": 776,
+                  "url": "/images/drt1.jpg"
+                },
+                {
+                  "id": 778,
+                  "url": "/images/dry2.jpg"
+                },
+                {
+                  "id": 779,
+                  "url": "/images/dry4.jpg"
+                },
+                {
+                  "id": 780,
+                  "url": "/images/dry5.jpg"
+                }
+              ],
+              "galleries": [
+                {
+                  "gallery_title": "New Gallery",
+                  "_id": "a6558c5"
+                }
+              ],
+              "aspect_ratio": "4:3",
+              "show_all_galleries_label": "All"
+            },
+            "elements": [],
+            "widgetType": "gallery"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "1f9eec6",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "cfce7e2",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "b856a8d",
+            "elType": "widget",
+            "settings": {
+              "title": "Common Drywall Projects We Handle",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "62848c2",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\">Repairing damage after plumbing leaks or roof repairs</p></li><li><p class=\"ds-markdown-paragraph\">Finishing basement or attic walls and ceilings</p></li><li><p class=\"ds-markdown-paragraph\">Creating smooth walls in older homes</p></li><li><p class=\"ds-markdown-paragraph\">Repairing damage from removed wallpaper or tiles</p></li><li><p class=\"ds-markdown-paragraph\">Installing and finishing drywall around new windows or doors</p></li><li><p class=\"ds-markdown-paragraph\">Fixing cosmetic damage before putting your home on the market</p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "74f6095",
+            "elType": "widget",
+            "settings": {
+              "title": "Serving the Greater Bradley Area",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "1fa83a1",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">We provide expert drywall services throughout our\u00a0<strong>20-mile service radius from Bradley, IL</strong>, including:<br /><strong>Bradley, Bourbonnais, Kankakee, Manteno, Momence, Herscher, Grant Park, Aroma Park, Bonfield, Chebanse, St. Anne</strong>, and surrounding communities.</p><hr />",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "105eccf",
+            "elType": "widget",
+            "settings": {
+              "title": "Don\u2019t Settle for Subpar Walls & Ceilings",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "3ed6106",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">Poor drywall work is instantly noticeable and detracts from your entire space. Trust a specialist with the experience and skill to deliver results that are smooth, strong, and seamless.</p><p class=\"ds-markdown-paragraph\"><strong>We provide the perfect canvas for your interior.</strong></p><hr />",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "5fd7016",
+            "elType": "widget",
+            "settings": {
+              "title": "Contact Your Local Drywall Experts",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "85d7daa",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">For drywall installation, repair, or finishing that stands the test of time, contact The Next Level Handyman LLC.</p><p class=\"ds-markdown-paragraph\"><strong>\ud83d\udcde Call for a Free On-Site Assessment: <a href=\"tel:(708) 551-8296\">(708) 551-8296</a></strong><br /><strong>\ud83d\udce7 Email:\u00a0<a href=\"mailto:thenextlevelhandymanllc@gmail.com\">thenextlevelhandymanllc@gmail.com</a></strong><br /><strong>\ud83d\udd58 Hours: Monday - Saturday, 8:00 AM - 4:00 PM</strong><br /><strong>\ud83d\udccd Proudly Serving Bradley, IL &amp; All Nearby Towns</strong></p><p class=\"ds-markdown-paragraph\"><em><strong>Licensed Drywall Contractor \u2022 Fully Insured \u2022 BBB Accredited \u2022 Free Estimates</strong></em></p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

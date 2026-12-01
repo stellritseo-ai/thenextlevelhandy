@@ -1,0 +1,813 @@
+[
+  {
+    "id": "24efffbc",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "background_background": "classic",
+      "background_image": {
+        "url": "/images/broad.jpg",
+        "id": 644,
+        "size": "",
+        "alt": "",
+        "source": "library"
+      }
+    },
+    "elements": [
+      {
+        "id": "76fe0437",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_align_items": "center",
+          "padding": {
+            "unit": "px",
+            "top": "60",
+            "right": "0",
+            "bottom": "60",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "6ac4ca45",
+            "elType": "widget",
+            "settings": {
+              "heading_typography_typography": "custom",
+              "heading_typography_font_family": "Inter",
+              "heading_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "heading_typography_font_weight": "800",
+              "heading_typography_text_decoration": "none",
+              "__globals__": {
+                "heading_color": "globals/colors?id=accent"
+              },
+              "heading_text_align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "hfe-site-title"
+          },
+          {
+            "id": "7193149e",
+            "elType": "widget",
+            "settings": {
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Inter",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "title_typography_font_weight": "700",
+              "__globals__": {
+                "title_color": "globals/colors?id=accent"
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "page-title"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "0a9afad",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "f446d54",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "margin": {
+            "unit": "px",
+            "top": "60",
+            "right": "0",
+            "bottom": "10",
+            "left": "0",
+            "isLinked": false
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "efe2a76",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_direction": "row"
+            },
+            "elements": [
+              {
+                "id": "7c8e447",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "width": {
+                    "unit": "%",
+                    "size": 62.091
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "_flex_size": "none",
+                  "_element_width": "initial"
+                },
+                "elements": [
+                  {
+                    "id": "ee8290f",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Transform Your Bathroom with 30 Years of Expert Design & Craftsmanship",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 34,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "800",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 48,
+                        "sizes": []
+                      },
+                      "align_mobile": "center",
+                      "typography_font_size_mobile": {
+                        "unit": "px",
+                        "size": 20,
+                        "sizes": []
+                      },
+                      "typography_line_height_mobile": {
+                        "unit": "em",
+                        "size": 1.5,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "4d261b3",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p class=\"ds-markdown-paragraph\">Your bathroom should be a sanctuary\u2014a space that combines daily functionality with personal style. At The Next Level Handyman LLC, we specialize in turning outdated, inefficient bathrooms into beautiful, modern retreats. Owner\u00a0<strong>Ken Farris</strong>\u00a0brings\u00a0<strong>three decades of hands-on remodeling experience</strong>\u00a0to every project, ensuring your vision is executed with precision, quality, and care. From simple updates to complete luxury overhauls, we handle every detail as your licensed, insured, and BBB Accredited bathroom remodeling contractor.</p><p class=\"ds-markdown-paragraph\">We don't just renovate spaces; we reimagine them, focusing on superior materials, expert plumbing and tile work, and timeless design that adds lasting value and enjoyment to your Bradley-area home.</p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 16,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 33,
+                        "sizes": []
+                      },
+                      "_margin": {
+                        "unit": "px",
+                        "top": "-11",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                      },
+                      "align_mobile": "center"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  },
+                  {
+                    "id": "6b9c8a3",
+                    "elType": "widget",
+                    "settings": {
+                      "text": "Schedule Your Free Bathroom Remodel Consultation",
+                      "selected_icon": {
+                        "value": "icon icon-screen",
+                        "library": "ekiticons"
+                      },
+                      "icon_indent": {
+                        "unit": "px",
+                        "size": 10,
+                        "sizes": []
+                      },
+                      "typography_typography": "custom",
+                      "typography_font_family": "Inter",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "button_box_shadow_box_shadow_type": "yes",
+                      "border_border": "solid",
+                      "border_width": {
+                        "unit": "px",
+                        "top": "1",
+                        "right": "1",
+                        "bottom": "1",
+                        "left": "1",
+                        "isLinked": true
+                      },
+                      "border_radius": {
+                        "unit": "px",
+                        "top": "6",
+                        "right": "6",
+                        "bottom": "6",
+                        "left": "6",
+                        "isLinked": true
+                      },
+                      "text_padding": {
+                        "unit": "px",
+                        "top": "15",
+                        "right": "25",
+                        "bottom": "15",
+                        "left": "25",
+                        "isLinked": false
+                      },
+                      "__globals__": {
+                        "background_color": "globals/colors?id=primary",
+                        "button_background_hover_color": "globals/colors?id=secondary"
+                      },
+                      "typography_font_size_mobile": {
+                        "unit": "px",
+                        "size": 15,
+                        "sizes": []
+                      },
+                      "text_padding_mobile": {
+                        "unit": "px",
+                        "top": "10",
+                        "right": "10",
+                        "bottom": "10",
+                        "left": "10",
+                        "isLinked": true
+                      },
+                      "link": {
+                        "url": "tel:(708) 551-8296",
+                        "is_external": "",
+                        "nofollow": "",
+                        "custom_attributes": ""
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "button"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "97964b6",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "ffe6d20",
+                    "elType": "widget",
+                    "settings": {
+                      "image": {
+                        "id": 797,
+                        "url": "/images/bath.jpg",
+                        "alt": "",
+                        "source": "library",
+                        "size": ""
+                      },
+                      "image_size": "full",
+                      "width": {
+                        "unit": "%",
+                        "size": 100,
+                        "sizes": []
+                      },
+                      "height": {
+                        "unit": "%",
+                        "size": 100,
+                        "sizes": []
+                      },
+                      "height_tablet": {
+                        "unit": "%",
+                        "size": "",
+                        "sizes": []
+                      },
+                      "height_mobile": {
+                        "unit": "%",
+                        "size": "",
+                        "sizes": []
+                      },
+                      "image_border_radius": {
+                        "unit": "px",
+                        "top": "10",
+                        "right": "10",
+                        "bottom": "10",
+                        "left": "10",
+                        "isLinked": true
+                      },
+                      "motion_fx_motion_fx_scrolling": "yes",
+                      "motion_fx_translateY_effect": "yes",
+                      "motion_fx_translateY_affectedRange": {
+                        "unit": "%",
+                        "size": "",
+                        "sizes": {
+                          "start": 0,
+                          "end": 67
+                        }
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "image"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "68bd659",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "f7f3fd6",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "c4a98d8",
+            "elType": "widget",
+            "settings": {
+              "title": "Why Choose Us for Your Bathroom Remodel?",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 25,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "85ed7b3",
+            "elType": "widget",
+            "settings": {
+              "editor": "<ul><li><p class=\"ds-markdown-paragraph\"><strong>End-to-End Project Management:</strong>\u00a0Ken oversees your entire remodel from the first design discussion to the final fixture installation, ensuring seamless coordination of all trades.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>30 Years of Problem-Solving Expertise:</strong>\u00a0We have the experience to navigate unexpected issues behind walls and under floors, keeping your project on track and on budget.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Quality Craftsmanship, Guaranteed:</strong>\u00a0As a\u00a0<strong>licensed and insured</strong>\u00a0contractor, we stand behind every tile set, every plumbing connection, and every finish detail.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Transparent Process:</strong>\u00a0You\u2019ll receive a detailed, fixed-price quote and regular updates. No hidden costs, no surprises.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Local Knowledge:</strong>\u00a0Serving the Bradley community for decades means we understand local homes and bring trusted relationships with suppliers and specialists.</p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "cadf3ab",
+            "elType": "widget",
+            "settings": {
+              "title": "Our Complete Bathroom Remodeling Services",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 28,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "d6805d5",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">We offer full-scale remodeling and focused upgrades to suit any scope and budget.</p><h3><strong>Comprehensive Full Remodels</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Complete Gut &amp; Renovation:</strong>\u00a0Transforming your space from the studs out.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Layout Reconfiguration:</strong>\u00a0Moving plumbing walls, expanding space, or redesigning the footprint for better flow.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Accessibility &amp; Aging-in-Place Modifications:</strong>\u00a0Installing walk-in showers, grab bars, and curbless entries.</p></li></ul><h3><strong>Expert Installations &amp; Upgrades</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Shower &amp; Bathtub Installation:</strong>\u00a0Custom tile showers, alcove tubs, freestanding tubs, and shower system upgrades.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Vanity &amp; Countertop Installation:</strong>\u00a0From pre-fabricated cabinets to custom built-ins with quartz, granite, or solid surface tops.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Precision Tile Work:</strong>\u00a0Flooring, shower walls, backsplashes, and decorative accents installed with waterproofing mastery.</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Fixture &amp; Lighting Updates:</strong>\u00a0Installing modern faucets, toilets, lighting, and ventilation fans.</p></li></ul><h3><strong>Partial Updates &amp; Refreshes</strong></h3><ul><li><p class=\"ds-markdown-paragraph\"><strong>Tile Over Existing Tile</strong>\u00a0(where applicable)</p></li><li><p class=\"ds-markdown-paragraph\"><strong>Vanity Replacement &amp; Countertop Swaps</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Fixture and Hardware Updates</strong></p></li><li><p class=\"ds-markdown-paragraph\"><strong>Regrouting &amp; Caulking Renewal</strong></p></li></ul>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "ec724ec",
+            "elType": "widget",
+            "settings": {
+              "title": "The Next Level Bathroom Remodel Process",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "40c6e7a",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\"><strong>1. Vision &amp; Planning Session</strong><br />We discuss your needs, style, and budget. Ken will take measurements, assess the existing plumbing/electrical, and help you explore design options and material selections.</p><p class=\"ds-markdown-paragraph\"><strong>2. Detailed Proposal &amp; Material Selection</strong><br />You\u2019ll receive a clear, written proposal outlining all costs, a project timeline, and a step-by-step plan. We\u2019ll help you choose materials at local suppliers.</p><p class=\"ds-markdown-paragraph\"><strong>3. Professional Demolition &amp; Preparation</strong><br />We protect your home, perform careful demolition, and handle all necessary rough-in work for plumbing and electrical.</p><p class=\"ds-markdown-paragraph\"><strong>4. Meticulous Construction &amp; Installation</strong><br />Our skilled team executes the build with precision:</p><ul><li><p class=\"ds-markdown-paragraph\">Framing &amp; waterproofing</p></li><li><p class=\"ds-markdown-paragraph\">Plumbing &amp; electrical rough-ins</p></li><li><p class=\"ds-markdown-paragraph\">Drywall, painting, and trim work</p></li><li><p class=\"ds-markdown-paragraph\">Tile setting and flooring</p></li><li><p class=\"ds-markdown-paragraph\">Final installation of all fixtures, cabinets, and mirrors</p></li></ul><p class=\"ds-markdown-paragraph\"><strong>5. Final Inspection &amp; Reveal</strong><br />We conduct a thorough final clean, walk you through your stunning new bathroom, and ensure every detail meets your complete satisfaction.</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "0c99d90",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "458e0ab",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "4f2f0a0",
+            "elType": "widget",
+            "settings": {
+              "wp_gallery": [
+                {
+                  "id": 808,
+                  "url": "/images/bath1.jpg"
+                },
+                {
+                  "id": 809,
+                  "url": "/images/bath2.jpg"
+                },
+                {
+                  "id": 810,
+                  "url": "/images/bath3.jpg"
+                },
+                {
+                  "id": 811,
+                  "url": "/images/bath4.jpg"
+                }
+              ],
+              "thumbnail_size": "medium",
+              "image_spacing": "custom"
+            },
+            "elements": [],
+            "widgetType": "image-gallery"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "999d585",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column"
+    },
+    "elements": [
+      {
+        "id": "743224a",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "e55ae81",
+            "elType": "widget",
+            "settings": {
+              "title": "Serving the Greater Bradley Area",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "ce9b44b",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p>We create beautiful bathrooms for homeowners throughout our\u00a0<strong>20-mile service radius from Bradley, IL</strong>, including:<br /><strong>Bradley, Bourbonnais, Kankakee, Manteno, Momence, Herscher, Grant Park, Aroma Park</strong>, and all surrounding communities.</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "224f2c1",
+            "elType": "widget",
+            "settings": {
+              "title": "Invest in a Bathroom You\u2019ll Love for Years",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              },
+              "align_mobile": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "77341d3",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p class=\"ds-markdown-paragraph\">A well-executed bathroom remodel is one of the best investments you can make in your home, enhancing your daily routine and increasing your property\u2019s value. Trust a local expert with the proven track record to deliver.</p><p class=\"ds-markdown-paragraph\"><strong>We build your dream bathroom, down to the last detail.</strong></p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "9c126f9",
+            "elType": "widget",
+            "settings": {
+              "title": "Ready to Begin Your Transformation?",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 34,
+                "sizes": []
+              },
+              "typography_font_weight": "800",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 48,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "4fcaf94",
+            "elType": "widget",
+            "settings": {
+              "editor": "<div class=\"ds-message _63c77b1\"><div class=\"ds-markdown\"><p class=\"ds-markdown-paragraph\">Contact Ken Farris today to start the conversation about your new bathroom.</p><p class=\"ds-markdown-paragraph\"><strong>\ud83d\udcde Call to Schedule Your Free In-Home Consultation: <a href=\"tel:(708) 551-8296\">(708) 551-8296</a></strong><br /><strong>\ud83d\udce7 Email:\u00a0<a href=\"mailto:thenextlevelhandymanllc@gmail.com\">thenextlevelhandymanllc@gmail.com</a></strong><br /><strong>\ud83d\udd58 Hours: Monday - Saturday, 8:00 AM - 4:00 PM</strong><br /><strong>\ud83d\udccd Proudly Designing &amp; Remodeling Bathrooms Across the Bradley Region</strong></p><p class=\"ds-markdown-paragraph\"><em><strong>Licensed Bathroom Remodeler \u2022 Fully Insured &amp; Bonded \u2022 BBB Accredited \u2022 Free Detailed Quotes</strong></em></p></div></div>",
+              "typography_typography": "custom",
+              "typography_font_family": "Inter",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 16,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 33,
+                "sizes": []
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "-11",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

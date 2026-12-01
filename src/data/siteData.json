@@ -1,0 +1,460 @@
+{
+  "siteName": "The Next Level Handyman LLC",
+  "siteDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+  "logo": "/images/cropped-logo-4.png",
+  "siteLogoAlt": "/images/logo-1.png",
+  "favicon": "/images/cropped-cropped-logo-3.png",
+  "navMenu": [
+    {
+      "id": "77",
+      "order": 1,
+      "parent": "0",
+      "title": "Home",
+      "url": "/",
+      "type": "post_type",
+      "object": "page",
+      "object_id": "15",
+      "classes": "a:1:{i:0;s:0:\"\";}",
+      "children": []
+    },
+    {
+      "id": "76",
+      "order": 2,
+      "parent": "0",
+      "title": "About Us",
+      "url": "/about-us/",
+      "type": "post_type",
+      "object": "page",
+      "object_id": "18",
+      "classes": "a:1:{i:0;s:0:\"\";}",
+      "children": []
+    },
+    {
+      "id": "75",
+      "order": 3,
+      "parent": "0",
+      "title": "Services",
+      "url": "/services/",
+      "type": "post_type",
+      "object": "page",
+      "object_id": "21",
+      "classes": "a:1:{i:0;s:0:\"\";}",
+      "children": [
+        {
+          "id": "71",
+          "order": 4,
+          "parent": "75",
+          "title": "Handyman",
+          "url": "/handyman/",
+          "type": "post_type",
+          "object": "page",
+          "object_id": "29",
+          "classes": "a:1:{i:0;s:0:\"\";}",
+          "children": []
+        },
+        {
+          "id": "70",
+          "order": 5,
+          "parent": "75",
+          "title": "General Contractor",
+          "url": "/general-contractor/",
+          "type": "post_type",
+          "object": "page",
+          "object_id": "31",
+          "classes": "a:1:{i:0;s:0:\"\";}",
+          "children": []
+        },
+        {
+          "id": "69",
+          "order": 6,
+          "parent": "75",
+          "title": "Drywall Contractors",
+          "url": "/drywall-contractors/",
+          "type": "post_type",
+          "object": "page",
+          "object_id": "33",
+          "classes": "a:1:{i:0;s:0:\"\";}",
+          "children": []
+        },
+        {
+          "id": "68",
+          "order": 7,
+          "parent": "75",
+          "title": "Bathroom Remodel",
+          "url": "/bathroom-remodel/",
+          "type": "post_type",
+          "object": "page",
+          "object_id": "35",
+          "classes": "a:1:{i:0;s:0:\"\";}",
+          "children": []
+        },
+        {
+          "id": "67",
+          "order": 8,
+          "parent": "75",
+          "title": "Window Installation",
+          "url": "/window-installation/",
+          "type": "post_type",
+          "object": "page",
+          "object_id": "37",
+          "classes": "a:1:{i:0;s:0:\"\";}",
+          "children": []
+        },
+        {
+          "id": "66",
+          "order": 9,
+          "parent": "75",
+          "title": "Kitchen Remodel",
+          "url": "/kitchen-remodel/",
+          "type": "post_type",
+          "object": "page",
+          "object_id": "39",
+          "classes": "a:1:{i:0;s:0:\"\";}",
+          "children": []
+        },
+        {
+          "id": "65",
+          "order": 10,
+          "parent": "75",
+          "title": "Floor Installation",
+          "url": "/floor-installation/",
+          "type": "post_type",
+          "object": "page",
+          "object_id": "41",
+          "classes": "a:1:{i:0;s:0:\"\";}",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "74",
+      "order": 11,
+      "parent": "0",
+      "title": "Our Works",
+      "url": "/our-works/",
+      "type": "post_type",
+      "object": "page",
+      "object_id": "23",
+      "classes": "a:1:{i:0;s:0:\"\";}",
+      "children": []
+    },
+    {
+      "id": "73",
+      "order": 12,
+      "parent": "0",
+      "title": "Reviews",
+      "url": "/reviews/",
+      "type": "post_type",
+      "object": "page",
+      "object_id": "25",
+      "classes": "a:1:{i:0;s:0:\"\";}",
+      "children": []
+    },
+    {
+      "id": "72",
+      "order": 13,
+      "parent": "0",
+      "title": "Contact Us",
+      "url": "/contact-us/",
+      "type": "post_type",
+      "object": "page",
+      "object_id": "27",
+      "classes": "a:1:{i:0;s:0:\"\";}",
+      "children": []
+    }
+  ],
+  "pages": {
+    "home": {
+      "id": "15",
+      "slug": "home",
+      "title": "Home",
+      "seoTitle": "General Contractor in Bradley for Your Home Needs - The Next Level Handyman LLC",
+      "seoDescription": "Find a reliable General Contractor in Bradley for all your home repair and renovation needs with expert craftsmanship.",
+      "ogImage": "/images/about-img.png"
+    },
+    "about-us": {
+      "id": "18",
+      "slug": "about-us",
+      "title": "About Us",
+      "seoTitle": "About Us - The Next Level Handyman LLC",
+      "seoDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+      "ogImage": "/images/ken.jpg"
+    },
+    "services": {
+      "id": "21",
+      "slug": "services",
+      "title": "Services",
+      "seoTitle": "Services - The Next Level Handyman LLC",
+      "seoDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+      "ogImage": "/images/cropped-logo-4.png"
+    },
+    "our-works": {
+      "id": "23",
+      "slug": "our-works",
+      "title": "Our Works",
+      "seoTitle": "Our Works - The Next Level Handyman LLC",
+      "seoDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+      "ogImage": "/images/1-1.jpg"
+    },
+    "reviews": {
+      "id": "25",
+      "slug": "reviews",
+      "title": "Reviews",
+      "seoTitle": "Reviews - The Next Level Handyman LLC",
+      "seoDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+      "ogImage": "/images/cropped-logo-4.png"
+    },
+    "contact-us": {
+      "id": "27",
+      "slug": "contact-us",
+      "title": "Contact Us",
+      "seoTitle": "Contact Us - The Next Level Handyman LLC",
+      "seoDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+      "ogImage": "/images/cropped-logo-4.png"
+    },
+    "handyman": {
+      "id": "29",
+      "slug": "handyman",
+      "title": "Handyman",
+      "seoTitle": "Handyman - The Next Level Handyman LLC",
+      "seoDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+      "ogImage": "/images/handy.jpg"
+    },
+    "general-contractor": {
+      "id": "31",
+      "slug": "general-contractor",
+      "title": "General Contractor",
+      "seoTitle": "General Contractor - The Next Level Handyman LLC",
+      "seoDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+      "ogImage": "/images/gen1-2.jpg"
+    },
+    "drywall-contractors": {
+      "id": "33",
+      "slug": "drywall-contractors",
+      "title": "Drywall Contractors",
+      "seoTitle": "Drywall Contractors - The Next Level Handyman LLC",
+      "seoDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+      "ogImage": "/images/dry.jpg"
+    },
+    "bathroom-remodel": {
+      "id": "35",
+      "slug": "bathroom-remodel",
+      "title": "Bathroom Remodel",
+      "seoTitle": "Bathroom Remodel - The Next Level Handyman LLC",
+      "seoDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+      "ogImage": "/images/bath.jpg"
+    },
+    "window-installation": {
+      "id": "37",
+      "slug": "window-installation",
+      "title": "Window Installation",
+      "seoTitle": "Window Installation - The Next Level Handyman LLC",
+      "seoDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+      "ogImage": "/images/win.jpg"
+    },
+    "kitchen-remodel": {
+      "id": "39",
+      "slug": "kitchen-remodel",
+      "title": "Kitchen Remodel",
+      "seoTitle": "Kitchen Remodel - The Next Level Handyman LLC",
+      "seoDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+      "ogImage": "/images/kit.jpg"
+    },
+    "floor-installation": {
+      "id": "41",
+      "slug": "floor-installation",
+      "title": "Floor Installation",
+      "seoTitle": "Floor Installation - The Next Level Handyman LLC",
+      "seoDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+      "ogImage": "/images/floor.jpg"
+    },
+    "free-estimate": {
+      "id": "1112",
+      "slug": "free-estimate",
+      "title": "Free Estimate",
+      "seoTitle": "Free Estimate - The Next Level Handyman LLC",
+      "seoDescription": "30 Years of Trust. One Call for Everything. Licensed, Insured, & BBB Accredited. Owner Ken Farris brings three decades of expert craftsmanship to every project\u2014big or small.",
+      "ogImage": "/images/cropped-logo-4.png"
+    },
+    "handyman-near-me-bradley-il": {
+      "id": "1477",
+      "slug": "handyman-near-me-bradley-il",
+      "title": "Handyman Near Me Bradley IL",
+      "seoTitle": "Handyman Near Me Bradley IL - The Next Level Handyman LLC",
+      "seoDescription": "Looking for a reliable handyman near me Bradley IL? Discover local services to tackle your home improvement projects.",
+      "ogImage": "/images/handy.jpg"
+    }
+  },
+  "chaty": {
+    "active": true,
+    "color": "#FF6060",
+    "ctaText": "Contact us",
+    "ctaBgColor": "#ffffff",
+    "ctaTextColor": "#333333",
+    "position": "right",
+    "size": 54,
+    "closeButtonText": "Hide",
+    "channels": [
+      {
+        "type": "phone",
+        "title": "Phone",
+        "value": "tel:7085518296",
+        "bgColor": "#03E78B",
+        "newWindow": false
+      },
+      {
+        "type": "facebook_messenger",
+        "title": "Facebook Messenger",
+        "value": "https://m.me/TheNextLevelHandymanLLC/",
+        "bgColor": "#1E88E5",
+        "newWindow": true
+      }
+    ]
+  },
+  "reviews": {
+    "google": {
+      "html": "<div class=\" ti-widget \" data-layout-id=\"13\" data-layout-category=\"slider\" data-set-id=\"\" data-pid=\"\" data-language=\"en\" data-close-locale=\"Close\" data-review-target-width=\"275\" data-css-version=\"2\" data-review-text-mode=\"readmore\" data-reply-by-locale=\"Owner's reply\" data-only-rating-locale=\"This user only left a rating.\" data-pager-autoplay-timeout=\"6\" > <div class=\"ti-widget-container ti-col-4\"> <div class=\"ti-footer source-%platform%\"> <div class=\"ti-row\"> <div class=\"ti-profile-img\"> <img src=\"https://cdn.trustindex.io/companies/default_avatar.jpg\" srcset=\"https://cdn.trustindex.io/companies/default_avatar.jpg 2x\" alt=\"%site_name%\" loading=\"lazy\" /> </div> <div class=\"ti-profile-details\"> <div class=\"ti-name\"> %site_name%</div> <span class=\"ti-stars\"><!-- STARS-CONTENT --></span> <div class=\"ti-rating-text\"> <span class=\"nowrap\"><strong>RATING_NUMBER PLATFORM_NAME reviews</strong></span> </div> <!-- HEADER-BUTTON-START<div class=\"ti-header-write-btn-container\"> <a href=\"%footer_link%\" class=\"ti-header-write-btn\" role=\"button\" aria-label=\"Write a review to %platform%\" target=\"_blank\" rel=\"noopener\" >Write a review</a> </div> HEADER-BUTTON-END --> </div> </div> </div> <div class=\"ti-reviews-container\"> <div class=\"ti-controls\"> <div class=\"ti-next\" aria-label=\"Next review\" role=\"button\" tabindex=\"0\"></div> <div class=\"ti-prev\" aria-label=\"Previous review\" role=\"button\" tabindex=\"0\"></div> </div> <div class=\"ti-reviews-container-wrapper\"> <!-- R-LIST --> <div class=\"ti-review-item source-%platform% ti-image-layout-thumbnail\" data-platform-page-url=\"\" data-time=\"\" data-id=\"cfcd208495d565ef66e7dff9f98764da\" data-language=\"\" data-rating=\"5\" data-max-rating=\"5\" > <div class=\"ti-inner\"> <div class=\"ti-review-header\"> <div class=\"ti-platform-icon ti-with-tooltip\"> <span class=\"ti-tooltip\">Posted on %platform%</span> <img src=\"https://cdn.trustindex.io/assets/platform/%platform%/icon.svg\" alt=\"%platform%\" width=\"20\" height=\"20\" loading=\"lazy\" /> </div> <div class=\"ti-profile-img\"> <img src=\"%reviewer_photo%\" srcset=\"%reviewer_photo% 2x\" alt=\"%reviewer_name% profile picture\" loading=\"lazy\" /> </div> <div class=\"ti-profile-details\"> <div class=\"ti-name\"> %reviewer_name% </div> <div class=\"ti-date\">%created_at%</div> </div> </div> <span class=\"ti-stars\"><!-- STARS-CONTENT --></span> <div class=\"ti-review-text-container ti-review-content\"><!-- R-CONTENT -->%text%<!-- R-CONTENT --></div> <span class=\"ti-read-more\" data-container=\".ti-review-content\" data-collapse-text=\"Hide\" data-open-text=\"Read more\" ></span> </div> </div> <!-- R-LIST --> </div> <div class=\"ti-controls-line\"> <div class=\"dot\"></div> </div> <div class=\"ti-footer-filter-text\"><!-- FOOTER FILTER TEXT --></div> <!-- VERIFIED BY TRUSTINDEX START <div class=\"ti-verified-by ti-verified-by-row\" data-style=\"1\"> <div class=\"ti-inner\"> Verified by Trustindex <span class=\"ti-info-icon\"></span> <div class=\"ti-disclaimer\">Trustindex verified badge is the Universal Symbol of Trust. Only the greatest companies can get the verified badge who has a review score above 4.5, based on customer reviews over the past 12 months. <a href=\"https://www.trustindex.io/?a=sys&c=verified-badge&url=/the-trustindex-verified-badge/\" target=\"_blank\">Read more</a></div> </div> </div> VERIFIED BY TRUSTINDEX END --> </div> </div> </div> ",
+      "items": [
+        {
+          "id": "1",
+          "hidden": "0",
+          "user": "Barbara Arseneau",
+          "user_photo": "https://lh3.googleusercontent.com/a/ACg8ocJdqf4F5294HrT5NCFGvQnJhHbN-wygw7wUwieK9SfTduritA=s120-c-rp-mo-br100",
+          "text": "We used Next Level Handyman for two jobs and we're very satisfied with their work.  We believe they charge fair prices as well.",
+          "rating": "5.0",
+          "highlight": null,
+          "date": "2026-01-31",
+          "reviewId": "Ci9DQUlRQUNvZENodHljRjlvT21WUGNucDVZeTFVWkRBNFQwOXViM1pNTlRJMFEyYxAB",
+          "reply": "Thank you for sharing your experience. It was a pleasure working with you."
+        }
+      ],
+      "reviewUrl": "https://www.google.com/maps/place/The+Next+Level+Handyman+LLC/data=!4m2!3m1!1s0x0:0xe058416277ae1f89?sa=X&ved=1t:2428&hl=en&ictx=111"
+    },
+    "thumbtack": {
+      "html": "<div class=\" ti-widget \" data-layout-id=\"16\" data-layout-category=\"grid\" data-set-id=\"\" data-pid=\"\" data-language=\"en\" data-close-locale=\"Close\" data-review-target-width=\"300\" data-css-version=\"2\" data-review-text-mode=\"readmore\" data-reply-by-locale=\"Owner's reply\" data-only-rating-locale=\"This user only left a rating.\" data-load-more-rows=\"3\" > <div class=\"ti-widget-container ti-col-3\"> <div class=\"ti-reviews-container\"> <div class=\"ti-reviews-container-wrapper\"> <!-- R-LIST --> <div class=\"ti-review-item source-%platform% ti-image-layout-thumbnail\" data-platform-page-url=\"\" data-time=\"\" data-id=\"cfcd208495d565ef66e7dff9f98764da\" data-language=\"\" data-rating=\"5\" data-max-rating=\"5\" > <div class=\"ti-inner\"> <div class=\"ti-review-header\"> <div class=\"ti-platform-icon ti-with-tooltip\"> <span class=\"ti-tooltip\">Posted on %platform%</span> <img src=\"https://cdn.trustindex.io/assets/platform/%platform%/icon.svg\" alt=\"%platform%\" width=\"20\" height=\"20\" loading=\"lazy\" /> </div> <div class=\"ti-profile-img\"> <img src=\"%reviewer_photo%\" srcset=\"%reviewer_photo% 2x\" alt=\"%reviewer_name% profile picture\" loading=\"lazy\" /> </div> <div class=\"ti-profile-details\"> <div class=\"ti-name\"> %reviewer_name% </div> <div class=\"ti-date\">%created_at%</div> </div> </div> <span class=\"ti-stars\"><!-- STARS-CONTENT --></span> <div class=\"ti-review-text-container ti-review-content\"><!-- R-CONTENT -->%text%<!-- R-CONTENT --></div> <span class=\"ti-read-more\" data-container=\".ti-review-content\" data-collapse-text=\"Hide\" data-open-text=\"Read more\" ></span> </div> </div> <!-- R-LIST --> </div> <div class=\"ti-load-more-reviews-container\"> <div class=\"ti-load-more-reviews-button\" style=\"display: none\">Load more</div> </div> </div> <div class=\"ti-footer\"> <div class=\"ti-rating-text\"> <span class=\"nowrap\"><strong>PLATFORM_NAME</strong> rating score: </span><span class=\"nowrap\"><strong>RATING_SCORE</strong> of RATING_SCALE, </span><span class=\"nowrap\">based on <strong>RATING_NUMBER reviews</strong></span><!-- FOOTER FILTER TEXT --> </div> </div> <div class=\"ti-footer-filter-text\"><!-- FOOTER FILTER TEXT --></div> <!-- VERIFIED BY TRUSTINDEX START <div class=\"ti-verified-by ti-verified-by-row\" data-style=\"1\"> <div class=\"ti-inner\"> Verified by Trustindex <span class=\"ti-info-icon\"></span> <div class=\"ti-disclaimer\">Trustindex verified badge is the Universal Symbol of Trust. Only the greatest companies can get the verified badge who has a review score above 4.5, based on customer reviews over the past 12 months. <a href=\"https://www.trustindex.io/?a=sys&c=verified-badge&url=/the-trustindex-verified-badge/\" target=\"_blank\">Read more</a></div> </div> </div> VERIFIED BY TRUSTINDEX END --> </div> </div> ",
+      "items": [
+        {
+          "id": "1",
+          "hidden": "0",
+          "user": "Lucky B.",
+          "user_photo": "https://cdn.trustindex.io/assets/default-avatar/noprofile-01.svg",
+          "text": "Did a great job installing my cooktop stove. Had to cut my countertop to make it fit and did for no extra charge. Very pleasant guy and very knowledgeable",
+          "rating": "5.0",
+          "highlight": null,
+          "date": "2024-01-04",
+          "reviewId": "505234188663373828-505234188668641287",
+          "reply": "Good morning! Thank you so much for the awesome review."
+        },
+        {
+          "id": "2",
+          "hidden": "0",
+          "user": "Carmin C.",
+          "user_photo": "https://cdn.trustindex.io/assets/default-avatar/noprofile-06.svg",
+          "text": "Next level handyman went over and beyond for all of my handyman needs. I will use next level handyman for all of the renovation I may need in the future..This company is a great resource to receive multiple services. The service rendered is very professional and I got my floors done and a TV mounted for a very reasonable price.  Five stars!!!\nI had an unexpected leak from the water Spicket on my house and The Handyman quickly fixed the leak. \nI couldn\u2019t have asked for a better contractor..\nThank you so very much Next level handyman!!!.5stats*****",
+          "rating": "5.0",
+          "highlight": null,
+          "date": "2023-05-30",
+          "reviewId": "486267480807333907-486267480809496608",
+          "reply": ""
+        },
+        {
+          "id": "3",
+          "hidden": "0",
+          "user": "Clarence H.",
+          "user_photo": "https://cdn.trustindex.io/assets/default-avatar/noprofile-06.svg",
+          "text": "So to update to my original review. Ken contacted me and delivered on his word as promised by completing the job.  I think that overall the work was good and im happy about the outcome.  Due to the amount of time it took to finish and the amount of dust (which he continuously apologized for) my updated review would be 3.5 stars. Before and after pictures are to follow. Thanks Ken.",
+          "rating": "1.0",
+          "highlight": null,
+          "date": "2023-05-29",
+          "reviewId": "484251660305981442-486185908919648282",
+          "reply": ""
+        },
+        {
+          "id": "4",
+          "hidden": "0",
+          "user": "Jane S.",
+          "user_photo": "https://cdn.trustindex.io/assets/default-avatar/noprofile-08.svg",
+          "text": "Excellent job done.  Ken was punctual and worked with our schedule",
+          "rating": "5.0",
+          "highlight": null,
+          "date": "2023-05-28",
+          "reviewId": "486126144698646548-486126144705527834",
+          "reply": ""
+        },
+        {
+          "id": "5",
+          "hidden": "0",
+          "user": "Nicholas B.",
+          "user_photo": "https://cdn.trustindex.io/assets/default-avatar/noprofile-07.svg",
+          "text": "Ken is a really great and professional. He got the jobs I needed assembled fast and efficiently. Very communicative and responsive and very polite. I will definitely hire him again in the near future. 5 stars hands down",
+          "rating": "5.0",
+          "highlight": null,
+          "date": "2023-05-26",
+          "reviewId": "485914995545825300-485914995547938846",
+          "reply": ""
+        },
+        {
+          "id": "6",
+          "hidden": "0",
+          "user": "Derrick M.",
+          "user_photo": "https://cdn.trustindex.io/assets/default-avatar/noprofile-03.svg",
+          "text": "He showed up, did the job professionally and was courteous. Awesome job.",
+          "rating": "5.0",
+          "highlight": null,
+          "date": "2023-05-25",
+          "reviewId": "485831068928589843-485831068935004180",
+          "reply": ""
+        },
+        {
+          "id": "7",
+          "hidden": "0",
+          "user": "Yemi A.",
+          "user_photo": "https://cdn.trustindex.io/assets/default-avatar/noprofile-03.svg",
+          "text": "Very professional",
+          "rating": "4.0",
+          "highlight": null,
+          "date": "2023-05-24",
+          "reviewId": "485803658185646100-485803658188283934",
+          "reply": ""
+        },
+        {
+          "id": "8",
+          "hidden": "0",
+          "user": "Charisse W.",
+          "user_photo": "https://cdn.trustindex.io/assets/default-avatar/noprofile-06.svg",
+          "text": "Ken is absolutely awesome. He was the first one to respond back and his professionalism is exceptional.",
+          "rating": "5.0",
+          "highlight": null,
+          "date": "2023-05-24",
+          "reviewId": "485800008347992094-485800008350720033",
+          "reply": ""
+        },
+        {
+          "id": "9",
+          "hidden": "0",
+          "user": "Cathy E.",
+          "user_photo": "https://cdn.trustindex.io/assets/default-avatar/noprofile-01.svg",
+          "text": "I'm very happy with Ken. He replied to my request right away he was on time. He got in got out fixed all the issues. I would definitely hire him again.",
+          "rating": "5.0",
+          "highlight": null,
+          "date": "2023-05-23",
+          "reviewId": "485726644536393761-485726644536025107",
+          "reply": ""
+        },
+        {
+          "id": "10",
+          "hidden": "0",
+          "user": "Jon s.",
+          "user_photo": "https://cdn.trustindex.io/assets/default-avatar/noprofile-09.svg",
+          "text": "I originally wrote a bad review for a large deck remodel because Ken ghosted me for two days, however he got back to me with an emergency and is getting back to work today. I will update the review as the project finishes.",
+          "rating": "3.0",
+          "highlight": null,
+          "date": "2023-05-06",
+          "reviewId": "484170838968336392-484244971700232199",
+          "reply": ""
+        }
+      ],
+      "reviewUrl": "https://www.thumbtack.com/il/bradley/handyman/next-level-handyman-llc/service/452984072054259724"
+    }
+  }
+}
